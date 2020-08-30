@@ -6,6 +6,8 @@ There are three primary sources of data: curated published and unpublished data 
 
 ## SGP 
 
+[Simplified database diagram](https://github.com/ufarrell/sgp_phase1/wiki/SGP-database-diagram)
+
 [Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/Published-studies)
 
 ## USGS
@@ -14,9 +16,7 @@ There are three primary sources of data: curated published and unpublished data 
 
 [USGS NGDB Rock to SGP](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB-to-SGP)
 
-## Simplified diagram of the database
 
-![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
 
 
 

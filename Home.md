@@ -8,7 +8,7 @@ There are three primary sources of data: curated published and unpublished data 
 
 [Simplified database diagram](https://github.com/ufarrell/sgp_phase1/wiki/SGP-database-diagram)
 
-[Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/Published-studies)
+[Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references)
 
 ## USGS
 

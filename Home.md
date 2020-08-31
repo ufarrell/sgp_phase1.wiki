@@ -5,6 +5,7 @@ Phase 1 of the data collection ended in August 2019.  A static version of the da
 There are three primary sources of data: curated published and unpublished data from SGP Collaborative Team and data from two USGS databases: USGS National Geochemical Database Rock (NGDB), and the Critical Metals in Black Shale project (CMIBS).  
 
 
+
 ## SGP 
 
 [Simplified database diagram](https://github.com/ufarrell/sgp_phase1/wiki/SGP-database-diagram)

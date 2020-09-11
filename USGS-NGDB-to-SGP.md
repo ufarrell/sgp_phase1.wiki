@@ -1,6 +1,15 @@
-This page will explain how USGS data was entered into SGP
-
 ## USGS NGDB Rock
+
+Details of USGS National Geochemical Database: Rock available here: https://mrdata.usgs.gov/ngdb/rock/
+
+USGS NGDB samples were filtered to include only sedimentary samples (i.e. samples with the xndryclass ‘sedimentary’, in addition to a small number of samples with the xndryclass  ‘unidentified’, but with a sedimentary rock type in the spec_type column). Samples were matched, using a combination of stratigraphy and location, to the continuous time age model by Jon Husson in order to assign interpreted ages. Specifically, the minimum and maximum age estimates from the Macrostrat model were entered, and the interpreted age was entered as the average of these values. Only samples with interpreted ages were entered into SGP. 
+
+An effort was made to match most USGS NGDB Rock columns to SGP columns, but in some cases compromises were required e.g. concatenating data from USGS columns into one SGP column. In most cases if a column was omitted it did not contain any values (all NULL). Where information was particularly important (e.g. stratigraphical names) the data was cleaned so that it could be matched to the existing dictionaries, although verbatim was also included.
+
+
+
+
+
 
 | USGS table\_name.column\_name  | USGS description                                                                                                                                                                                                                                                             | SGP table\_name.column\_name  | Notes                                                                                                                                                                                                                          |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

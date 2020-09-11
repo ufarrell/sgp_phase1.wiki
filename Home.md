@@ -14,9 +14,9 @@ There are three primary sources of data: curated published and unpublished data 
 
 ## USGS
 
-[USGS CMIBS to SGP](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS)
+[USGS CMIBS](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS)
 
-[USGS NGDB Rock to SGP](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB)
+[USGS NGDB Rock](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB)
 
 
 

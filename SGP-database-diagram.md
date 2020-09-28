@@ -1,5 +1,12 @@
 ![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
 
+The SGP dataset includes 20811 samples with 518291 results. 64% of the data come from 160 published sources (https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references). The remaining 36% are from unpublished sources, including new and legacy data. The samples come from 942 individual sites, from 46 countries (map, graph). 84% of samples were from the Neoproterozoic-Paleozoic, consistent with the Phase 1 goals. 64% of samples are fine grained siliciclastic rocks (shale, mudstone or siltstone). 
+
+Of the 20811 samples, 19672 have associated data: some samples from active projects did not yet have data at the time of the Phase 1 freeze. 
+
+
+
+
 ### Sample
 
 The primary sample-level details in the database are 

@@ -6,7 +6,7 @@ The primary sample-level details in the database are
 
 * lithology
 * color
-* is_bioturbated
+* is_bioturbated (t/f)
 
 Lithology is separated into basic rock type (e.g. shale, limestone) with the option of adding textural (e.g. silty, sandy) and compositional (e.g. calcareous, carbonaceous) descriptors. Samples can also be associated with fossils and sedimentary structures. 
 

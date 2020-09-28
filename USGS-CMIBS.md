@@ -1,3 +1,13 @@
+
+
+USGS-CMIBS had considerable overlap with USGS-NGDB and we removed all USGS-NGDB samples to begin with. Secondly, samples were excluded if the sample type included lithologies indicative of ore (SUCH AS?), or if the title of the study indicated that authors were primarily concerned with mineralized deposits, ore deposits, or studying the effect of metamorphism on shales  (e.g. the effect of sill emplacement on shales).
+
+CMIBS samples have been associated with Macrostrat continuous-time age models where possible, and given age information by SGP team members where not. CMIBS compiled samples have only minimal overlap with those compiled by the SGP team (<10 studies), as they are largely Phanerozoic studies published in the 1980s-early 2010s, whereas the median publication date of the papers in the SGP database is 2014. 
+
+
+
+
+
 | CMIBS column         | CMIBS column description                                                                                                                                                                                                   | SGP table\_name.column\_name(s)                                                     | Notes                                                                                                                                                                                           |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ADDL\_ATTR           | Additional attributes used to modify PRIMARY\_CLASS, SECONDARY\_CLASS, or SPECIFIC\_NAME; derived from sample codes in fields of original databases that do not have equivalent fields in the NGDB.                        | NOT IMPORTED                                                                        | All NULL for included samples                                                                                                                                                                   |

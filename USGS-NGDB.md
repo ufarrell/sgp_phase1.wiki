@@ -12,6 +12,7 @@ Of those samples:
 29% do not have a specific lithology (although lithological details may be available in verbatim fields)
 39% are from the Paleozoic, 25% from the Mesozoic and 33% from the Cenozoic. 
 
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_ngdbrock.png)
 
 ### Data filtering
 USGS NGDB samples were filtered to include only sedimentary samples (i.e. samples with the xndryclass ‘sedimentary’, in addition to a small number of samples with the xndryclass  ‘unidentified’, but with a sedimentary rock type in the spec_type column). Ultimately only 12% of the original samples were incorporated into the SGP database.

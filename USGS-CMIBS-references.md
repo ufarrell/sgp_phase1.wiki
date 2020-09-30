@@ -223,7 +223,7 @@ Paikaray, S., Banerjee, S., and Mukherji, S., 2008, Geochemistry of shales from 
 
 Pasava, Jan, Hladikova, J., and Dobes, P., 1996, Origin of Proterozoic metal-rich black shales from the Bohemian Massif, Czech Republic: Economic Geology, v. 91 (1996), pp. 63-79, accessed October 30, 2015 at http://dx.doi.org/10.2113/gsecongeo.91.1.63.
 
-Pašava, Jan, Barnes, Sarah-Jane, and Vymazalova, Anna, 2003, The use of mantle normalization and metal ratios in the identification of the sources of platinum-group elements in various metal-rich black shales: Mineralium Deposita, v. 38 (2003), pp. 775‚Äì783, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-003-0366-z.
+Pašava, Jan, Barnes, Sarah-Jane, and Vymazalova, Anna, 2003, The use of mantle normalization and metal ratios in the identification of the sources of platinum-group elements in various metal-rich black shales: Mineralium Deposita, v. 38 (2003), pp. 775-783, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-003-0366-z.
 
 Pašava, Jan, Oszczepalski, Slawomir, Du, Andao, 2010, Re-Os age of non-mineralized black shale from the Kupferschiefer, Poland, and implications for metal enrichment: Mineralium Deposita, v. 45 (2010), pp. 189-199, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-009-0269-8.
 

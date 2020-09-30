@@ -22,7 +22,7 @@ Interpreted age is a numerical estimate for the age of each sample in millions o
 
 Maximum and minimum ages can also be stored, and indeed, are critical for the type of re-weighted bootstrap analyses employed by many SGP Working Group. The formal geological age name is recorded separately (see geological context below).
 
-## Geography
+## Geographical context
 
 Sites in the context of SGP are currently classified into 
 
@@ -66,10 +66,10 @@ The geological age is stored verbatim, in whatever system, local or internationa
 ### Lithostratigraphy
 Lithostratigraphical names were imported from Macrostrat in 2015 (see Peters et al. 2018,  section 2.5 Lithostratigraphic Names and Hierarchies for details). New names are added in the same format, and where possible identifiers are stored from national stratigraphic databases such as the British Geological Survey Lexicon of Named Stratigraphic Units, Canadian Weblex and Australian Stratigraphic Units database. Verbatim lithostratigraphic names are also stored, and may contain additional details, in particular in the case of USGS NGDB samples.
 
-**Biostratigraphy**
+### Biostratigraphy
 The biostratigraphical information provided by authors is recorded verbatim, and if possible linked to a table of formal biozone names.
 
-**Depositional environment**
+### Depositional environment
 Contributors are asked to classify their samples into one of the following depositional environmental bins, with 1-3 based on Canfield et al. 2008 and subsequently Sperling et al. 2015:
 
 * Inner Shelf: Shale interbedded with abundant shallow-water indicators. This includes clastic beds with wave-generated sedimentary structures as well as shallow-water carbonates such as stromatolites, oolites, and rip-up conglomerates. Evidence of exposure—i.e. mudcracks, karsting, teepee structures—are often in relatively close stratigraphic proximity on the meters to 10s of meters scale.
@@ -86,19 +86,29 @@ These bins and descriptions are shale-centric, in keeping with the Phase 1 goals
 
 In addition, contributors have the opportunity to provide any other details that may be relevant in a notes field.
 
-## ### Analytical data
+## Analytical data
 
 The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex, and requires users to be alert to the determination unit.
  
 ### Batch
-Samples are grouped into batches, which are analyzed at a particular place on a particular date, or within a range of dates. The same sample may be part of several batches - e.g. in one batch sent for analysis at LabA in March 2020? , and in a second batch sent for analysis at LabB in December. Commercial analytical labs usually have their own identifiers (e.g. VAN numbers for results from Bureau Veritas) which are also stored in this table.
-Analysis
-Each batch may include one or more kinds of analysis e.g. isotopic and trace element analysis. In detail, each analysis includes three types of information about the experimental method: the preparation type (in SGP we are most concerned with the material the sample is powdered with e.g. Tungsten carbide shatterbox), an experimental method (e.g. a three-acid digestion) and an analytical method (e.g. ICP:MS). Controlled vocabularies were initially based on EarthChem lists, but additions were required in order to take into account the level of detail needed for SGP research. 
+
+Samples are grouped into batches, which are analyzed at a particular place on a particular date, or within a range of dates. The same sample may be part of several batches. Commercial analytical labs usually have their own identifiers (e.g. VAN numbers for results from Bureau Veritas) which are also stored in this table.
+
+### Analysis
+Each batch may include one or more kinds of analysis e.g. isotopic and trace element analysis. In detail, each analysis includes three types of information about the experimental method: 
+
+* preparation method
+* experimental method
+* analytical method
+
+The preparation type usually describes the way the rock sample was crushed to a powder for analysis. In SGP we are most concerned with the material the sample is powdered with e.g. Tungsten carbide shatterbox. The experimental method provides details of any treatment applied to the sample before is it measured e.g. a three-acid digestion. The analytical method provides details of how the sample is analyzed e.g. ICP:MS. Controlled vocabularies were initially based on [EarthChem lists](https://www.earthchem.org/data/templates), but additions were required in order to take into account the level of detail needed for SGP research. 
 
 Analyses may be run by and/or provided by a person. The former concept is useful locally for tracing data sheets to the person who ran the experiment. The latter is useful for assigning ownership to unpublished data. This is one example where the database is designed to deal with information at two scales - firstly, tracing results within a lab, where fine level detail is available (e.g. lab experiments producing data on a day-to-day basis in the Stanford Historical Geobiology Lab), and secondly dealing with legacy data (e.g. a collaborator might provide a batch of unpublished data produced at a lab over a longer time period, and the specifics of the lab personnel running the experiments is no longer available).
-Analyte_determination_limits and analyte_determination
-Each analysis can produce data for a suite of analytes with different detection limits. Lower and upper detection limits and the analyte measured are stored in the analyte_determination_limits table. Finally, the raw results are stored in the analyte_determination table, with their associated units. Uncertainty details, such as standard error and standard deviation, are also stored in this table. However, note that this kind of information is rarely reported in published data tables. Additional and less structured information about precision and accuracy can be found in the analysis notes, which are often cut directly from the methods section of a paper. 
 
-If the results are published, they are linked directly to a reference work on an individual basis (as opposed to by sample, for example) so a fine level distinction can be made between published and related unpublished data from the same samples. 
+### Analyte_determination_limits and analyte_determination
+
+Each analysis can produce data for a suite of analytes with different detection limits. Lower and upper detection limits and the analyte measured are stored in the analyte_determination_limits table. Finally, the raw results are stored in the analyte_determination table, with their associated units. Uncertainty details, such as standard error and standard deviation, are also stored in this table. However, note that this kind of information is rarely reported in published data tables. Additional and less structured information about precision and accuracy can be found in the analysis notes, on the analysis table. These are often cut directly from the methods section of a paper. 
+
+If the results are published, they are linked directly to a reference work on an individual basis so a fine level distinction can be made between published and related unpublished data from the same samples. 
 
 In SGP we make every effort not to include the same result twice. However replicates may legitimately be added, if the same sample has undergone analysis for the same analyte more than once. We do not currently assign new sample identifiers to sub-samples. A parent-child relationship may be added in Phase 2 when the focus will expand to include carbonate data. In that case, it may be important to assign a result to a subsample e.g.  a brachiopod within a grainstone. Abundance can only be empty (NULL) if the measurement is explicitly recorded as below or above detection limits. 

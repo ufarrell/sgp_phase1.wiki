@@ -107,7 +107,7 @@ The preparation type usually describes the way the rock sample was crushed to a 
 
 Analyses may be run by and/or provided by a person. The former concept is useful locally for tracing data sheets to the person who ran the experiment. The latter is useful for assigning ownership to unpublished data. This is one example where the database is designed to deal with information at two scales - firstly, tracing results within a lab, where fine level detail is available (e.g. lab experiments producing data on a day-to-day basis in the Stanford Historical Geobiology Lab), and secondly dealing with legacy data (e.g. a collaborator might provide a batch of unpublished data produced at a lab over a longer time period, and the specifics of the lab personnel running the experiments is no longer available).
 
-### Analyte_determination_limits and analyte_determination
+### Results
 
 Each analysis can produce data for a suite of analytes with different detection limits. Lower and upper detection limits and the analyte measured are stored in the analyte_determination_limits table. Finally, the raw results are stored in the analyte_determination table, with their associated units. Uncertainty details, such as standard error and standard deviation, are also stored in this table. However, note that this kind of information is rarely reported in published data tables. Additional and less structured information about precision and accuracy can be found in the analysis notes, on the analysis table. These are often cut directly from the methods section of a paper. 
 

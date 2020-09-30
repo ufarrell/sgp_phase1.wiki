@@ -1,8 +1,12 @@
-SGP collaborators are involved in providing details about their samples (using MS Excel templates), and providing published data tables and unpublished data from their own archives. In addition some data has been extracted from relevant published studies where the authors are not directly involved and context information is coded by the SGP team using information provided in the paper.
+SGP collaborators provide sample, locality and geological context details (using MS Excel templates), as well as published data tables and unpublished data from their own archives. 
 
-Collaborators are asked to provide locality, sample and geological context information. Detailed instructions are provided and data consistency is further promoted by using drop-down lists (from controlled vocabularies) where possible.  Each context sheet undergoes quality control checks and cleaning in the database before entry into the relevant tables (e.g. adding new stratigraphic names if necessary, checking for duplicates in the database). Multiple people can contribute to a context sheet for a set of samples and this information is used in part to provide author lists for SGP publications. 
+In addition some data has been extracted from relevant published studies where the authors are not directly involved and context information is coded by the SGP team using information provided in the paper.
 
-Contributors are encouraged to fill context sheets as completely as possible, and the user guide highlights key fields
+### Context
+
+Where relevent, data standards are enforced using drop-down lists (from dictionaries/controlled vocabularies). Each sheet undergoes quality control before upload to the database. QC includes checking data types, matching to dictionaries, cleaning whitespace and special characters, and checking against existing entries for duplicates.
+
+Contributors are encouraged to fill context sheets as completely as possible, and the user guide highlights key fields:
 
 * section name
 * section type
@@ -15,10 +19,16 @@ Contributors are encouraged to fill context sheets as completely as possible, an
 * depositional environment bin
 * interpreted age 
 
-However, for a variety of reasons contributors do not always fill out every column, which has implications for searching and parsing the data.
+For a variety of reasons contributors do not always fill out every column, which has implications for searching and parsing the data. We recommend that users are liberal with their search terms to start, before applying stringent filters.
 
-Analytical data is received or extracted from published studies in multiple formats, although we encourage contributors to send csv or excel files. Data sheets are also vetted and cross checked against published tables, and if there are obvious inconsistencies then the contributors are asked for clarification and we make any corrections necessary. 
+Verbatim information is entered alongside dictionary-matched information in several cases, in particular for lithostratigraphic names, geological ages, depositional environment and lithology.
 
-However, the SGP view is that contributors will know their own samples and data best, and we accept most data as it is submitted. The same applies to the context information and this can lead to some apparent contradictions in the final dataset. For instance, there may be legitimate geological disagreement about basin type, or different workers may apply different age models to a given Formation (especially in the Precambrian, where absolute ages may be scarce and age models rely on indirect methods such as carbon isotope chemostratigraphy). 
+Apart from basic data cleaning we accept most context information as it provided. In some cases, therefore, there may be legitimate geological disagreement about basin type, for example, from one study to another, or different workers may apply different age models to a given Formation (especially in the Precambrian, where absolute ages may be scarce and age models rely on indirect methods such as carbon isotope chemostratigraphy). 
 
-Verbatim information is entered alongside dictionary-matched information in several cases, in particular for lithostratigraphic names, geological ages, depositional environment, lithology and analytical methods. This prevents the loss of subtle details, while also maintaining clean data standards. It is also useful for preventing loss of data quality as the database evolves - for example, verbatim values will be analysed again after Phase 1 data freeze, to see if similar information frequently appears, thus justifying addition to/revision of dictionary tables, or addition of new columns.
+
+### Analytical data
+
+Analytical data is received or extracted from published studies in multiple formats, although we encourage contributors to send csv or excel files. Data sheets are vetted and cross checked against published tables, and if there are obvious inconsistencies then the contributors are asked for clarification and we make any corrections necessary. 
+
+In the absence of obvious errors, however, the SGP view is that contributors will know their own samples and data best, and we accept data as it is submitted. 
+

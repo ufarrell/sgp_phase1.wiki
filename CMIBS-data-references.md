@@ -1,18 +1,29 @@
 Abanda, P.A., and Hannigan, R.E., 2006, Effect of diagenesis on trace element partitioning in shales: Chemical Geology, v. 230 (2006), pp. 42-59, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2005.11.011.
+
 Abre, P., Cingolani, C., Zimmermann, U., Cairncross, B., and Chemale Jr., F., 2011, Provenance of Ordovician clastic sequences of the San Rafael Block (Central Argentina), with emphasis on the Pon√≥n Trehu√© Formation: Gondwana Research, v. 19 (2011), pp. 275-290, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.gr.2010.05.013.
+
 Adams, C.J., Cluzel, D., and Griffin, W.L., 2009, Detrital-zircon ages and geochemistry of sedimentary rocks in basement Mesozoic terranes and their cover rocks in New Caledonia, and provenances at the eastern Gondwanaland margin: Australian Journal of Earth Sciences, v. 56 (8), pp. 1023-1047, accessed October 30, 2015 at http://dx.doi.org/10.1080/08120090903246162.
+
 Alberdi-Genolet, Margarita, and Tocco, Rafael, 1999, Trace metals and organic geochemistry of the Machiques Member (Aptian ‚Äì Albian) and La Luna Formation (Cenomanian‚Äì Campanian), Venezuela: Chemical Geology, v. 160 (1999), pp. 19‚Äì38, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(99)00044-3.
+
 Algeo, Thomas J., and Maynard, J. Barry, 2004, Trace-element behavior and redox facies in core shales of Upper Pennsylvanian Kansas-type cyclothems: Chemical Geology, v. 206 (2004), pp. 289-318, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2003.12.009.
+
 Armstrong, D.K., 2001, A regional evaluation of the shale resource potential of the Upper Ordovician Queenston Formation, southern Ontario: Ontario Geological Survey, Open File Report 6058, 148 p., accessed October 30, 2015 at http://www.geologyontario.mndmf.gov.on.ca/mndmfiles/pub/data/imaging/OFR6058/OFR6058.pdf.
-"Armstrong, D.K., and Sergerie, P., 2002, Data for the comparative resource evaluation 
-of selected shale units, southern Ontario: Ontario Geological Survey, Open File
-Report 6094, 160 p., accessed October 30, 2015 at http://www.geologyontario.mndmf.gov.on.ca/mndmfiles/pub/data/imaging/OFR6094/OFR6094.pdf."
+
+Armstrong, D.K., and Sergerie, P., 2002, Data for the comparative resource evaluation of selected shale units, southern Ontario: Ontario Geological Survey, Open File Report 6094, 160 p., accessed October 30, 2015 at http://www.geologyontario.mndmf.gov.on.ca/mndmfiles/pub/data/imaging/OFR6094/OFR6094.pdf.
+
 Arnaboldi, Michela, and Meyers, Philip A., 2007, Trace element indicators of increased primary production and decreased water-column ventilation during deposition of latest Pliocene sapropels at five locations across the Mediterranean Sea: Palaeogeography, Palaeoclimatology, Palaeoecology, v. 249 (2007), pp. 425-443, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.palaeo.2007.02.016.
+
 Asiedu, D.K., Suzuki, S., Nogami, K., and Shibata, T., 2000, Geochemistry of Lower Cretaceous sediments, Inner Zone of Southwest Japan: constraints on provenance and tectonic environment: Geochemical Journal, v. 34 (2000), pp. 155-173, accessed October 30, 2015 at http://www.terrapub.co.jp/journals/GJ/pdf/3402/34020155.pdf.
+
 Asiedu, D.K., Dampare, S.B., Asamoah Sakyi, P., Banoeng-Yakubo, B., Osae, S., Nyarko, B. J. B., and Manu, J., 2004, Geochemistry of Paleoproterozoic metasedimentary rocks from the Birim diamondiferous field, southern Ghana: implications for provenance and crustal evolution at the Archean-Proterozoic boundary: Geochemical Journal, v. 38 (2004), pp. 215-228, accessed October 30, 2015 at http://www.terrapub.co.jp/journals/GJ/pdf/3803/38030215.pdf.
+
 Baioumy, Hassan M., Eglinton, Lorraine B., and Peucker-Ehrenbrink, Bernhard, 2011, Rhenium-osmium isotope and platinum group element systematics of marine vs. non-marine organic-rich sediments and coals from Egypt: Chemical Geology, v. 285 (2011), pp. 70-81, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2011.02.026.
+
 Basson Smith, Albertus J., 2007, The paleo-environmental significance of the iron-formations and iron-rich mudstones of the Mesoarchean Witwatersrand-Mozaan basin, South Africa: M.Sc. thesis, University of Johannesburg, 238 p., accessed October 30, 2015 at https://ujdigispace.uj.ac.za/bitstream/handle/10210/2440/AJBSmith_MSc(LowRes).pdf?sequence=1.
+
 Bavinton, O.A., and Taylor, S.R., 1980, Rare earth element geochemistry of Archean metasedimentary rocks from Kambalda, Western Australia: Geochimica et Cosmochimica Acta, v. 44 (1980), pp. 639-648, accessed October 30, 2015 at http://dx.doi.org/10.1016/0016-7037(80)90154-4.
+
 Berryman, Robert R., 2012, Constraints on development of anoxia through geochemical facies mapping of Devonian black shales in the Midcontinent: M.Sc. thesis, Oklahoma State University, 66 p., accessed October 30, 2015 at http://gradworks.umi.com/15/13/1513249.html.
 Bhatia, M.R., 1985, Rare earth element geochemistry of Australian Paleozoic graywackes and mudrocks: provenance and tectonic control: Sedimentary Geology, v. 45 (1985), pp. 97-113, accessed October 30, 2015 at http://dx.doi.org/10.1016/0037-0738(85)90025-9.
 Bolhar, Robert, Kamber, Balz S., Moorbath, Stephen, Whitehouse, Martin J., and Collerson, Kenneth D., 2005, Chemical characterization of earth's most ancient clastic metasediments from the Isua Greenstone Belt, southern West Greenland: Geochimica et Cosmochimica Acta, v. 69 (2005), pp. 1555-1573, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.gca.2004.09.023.

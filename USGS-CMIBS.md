@@ -5,6 +5,8 @@ Detailed metadata can be found here: https://www.sciencebase.gov/catalog/item/59
 ### Data summary
 USGS CMIBS includes 12797 samples with 409188 results. The samples are from 45 countries, with 40% from Canada, 27% from the United States and 13% from Australia. The majority of samples are fine-grained siliciclastic sediments (69% shale, mudstone, siltstone or argillite). 60% of samples with interpreted age are from the Palaeozoic, 24% from the Mesozoic, 2% from the Cenozoic and 15% are Precambrian. 
 
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_cmibs.png)
+
 ### Data filtering
 USGS-CMIBS had considerable overlap with USGS-NGDB and we removed all USGS-NGDB samples to begin with. Secondly, samples were excluded if the sample type included lithologies indicative of ore, or if the title of the study indicated that authors were primarily concerned with mineralized deposits, ore deposits, or studying the effect of metamorphism on shales (e.g. the effect of sill emplacement on shales).
 

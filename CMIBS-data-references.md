@@ -1,10 +1,10 @@
 Abanda, P.A., and Hannigan, R.E., 2006, Effect of diagenesis on trace element partitioning in shales: Chemical Geology, v. 230 (2006), pp. 42-59, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2005.11.011.
 
-Abre, P., Cingolani, C., Zimmermann, U., Cairncross, B., and Chemale Jr., F., 2011, Provenance of Ordovician clastic sequences of the San Rafael Block (Central Argentina), with emphasis on the Pon√≥n Trehu√© Formation: Gondwana Research, v. 19 (2011), pp. 275-290, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.gr.2010.05.013.
+Abre, P., Cingolani, C., Zimmermann, U., Cairncross, B., and Chemale Jr., F., 2011, Provenance of Ordovician clastic sequences of the San Rafael Block (Central Argentina), with emphasis on the Ponón Trehué Formation: Gondwana Research, v. 19 (2011), pp. 275-290, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.gr.2010.05.013.
 
 Adams, C.J., Cluzel, D., and Griffin, W.L., 2009, Detrital-zircon ages and geochemistry of sedimentary rocks in basement Mesozoic terranes and their cover rocks in New Caledonia, and provenances at the eastern Gondwanaland margin: Australian Journal of Earth Sciences, v. 56 (8), pp. 1023-1047, accessed October 30, 2015 at http://dx.doi.org/10.1080/08120090903246162.
 
-Alberdi-Genolet, Margarita, and Tocco, Rafael, 1999, Trace metals and organic geochemistry of the Machiques Member (Aptian ‚Äì Albian) and La Luna Formation (Cenomanian‚Äì Campanian), Venezuela: Chemical Geology, v. 160 (1999), pp. 19‚Äì38, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(99)00044-3.
+Alberdi-Genolet, Margarita, and Tocco, Rafael, 1999, Trace metals and organic geochemistry of the Machiques Member (Aptian - Albian) and La Luna Formation (Cenomanian - Campanian), Venezuela: Chemical Geology, v. 160 (1999), pp. 19‚Äì38, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(99)00044-3.
 
 Algeo, Thomas J., and Maynard, J. Barry, 2004, Trace-element behavior and redox facies in core shales of Upper Pennsylvanian Kansas-type cyclothems: Chemical Geology, v. 206 (2004), pp. 289-318, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2003.12.009.
 
@@ -38,7 +38,7 @@ Cameron, E.M., and Jonasson, I.R., 1972, Mercury in precambrian shales of the Ca
 
 Cameron, E.M., and Garrels, R.M., 1980, Geochemical compositions of some Precambrian shales from the Canadian Shield: Chemical Geology, v. 28 (1980), pp. 181-197, accessed October 30, 2015 at http://dx.doi.org/10.1016/0009-2541(80)90046-7.
 
-Camire', G., La Fl√®che, M.R., and  Malo, M., 1993, G√©ochimie des roches volcaniques cambro-ordoviciennes du Groupe de Shickshock: incidences sur la stratigraphie et le contexte g√©otectonique de la Gasp√©sie septentrionale: dans Recherches en cours, Partie E; Commission g√©ologique du Canada, √âtude 93-1E, pp. 281 -290, accessed October 30, 2015 at http://ftp2.cits.rncan.gc.ca/pub/geott/ess_pubs/184/184087/pa_93_1e.pdf.
+Camire', G., La Flèche, M.R., and  Malo, M., 1993, Géochimie des roches volcaniques cambro-ordoviciennes du Groupe de Shickshock: incidences sur la stratigraphie et le contexte géotectonique de la Gaspésie septentrionale: dans Recherches en cours, Partie E; Commission géologique du Canada, Étude 93-1E, pp. 281 -290, accessed October 30, 2015 at http://ftp2.cits.rncan.gc.ca/pub/geott/ess_pubs/184/184087/pa_93_1e.pdf.
 
 Campos Alvarez, N.O., and Roser, B.P., 2007, Geochemistry of black shales from the Lower Cretaceous Paja Formation, eastern Cordillera, Colombia: source weathering, provenance, and tectonic setting: Journal of South American Earth Sciences, v. 23 (2007), pp. 271-289, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.jsames.2007.02.003.
 
@@ -52,8 +52,7 @@ Cingolani, Carlos Alberto, Manassero, Marcelo, and Abre, Paulina, 2003,  Composi
 
 Clarke, D. B., and Halliday, A. N., 1980, Strontium isotope geology of the South Mountain Batholith, Nova Scotia: Geochimica et Cosmochimica Acta, v. 44 (1980), pp. 1045-1058, accessed October 30, 2015 at http://dx.doi.org/10.1016/0016-7037(80)90058-7.
 
-Stanley, Clifford R., and Gemmell, J. Bruce, 1995, Lithogeochemical exploration for metasomatic alteration zones using Pearce elemen t
-ratios: Heliyer case study: in Studies of VHMS-related alteration: geochemical and mineralogical vectors to ore; AMIRA/ARC project P439, Report 1, November 1995, Centre for Ore Deposit and Exploration Studies, University of Tasmania, pp. 119-123, accessed October 30, 2015 at http://www.utas.edu.au/__data/assets/pdf_file/0018/270009/P439_01_Nov_1995.pdf.
+Stanley, Clifford R., and Gemmell, J. Bruce, 1995, Lithogeochemical exploration for metasomatic alteration zones using Pearce element ratios: Heliyer case study: in Studies of VHMS-related alteration: geochemical and mineralogical vectors to ore; AMIRA/ARC project P439, Report 1, November 1995, Centre for Ore Deposit and Exploration Studies, University of Tasmania, pp. 119-123, accessed October 30, 2015 at http://www.utas.edu.au/__data/assets/pdf_file/0018/270009/P439_01_Nov_1995.pdf.
 
 Coveney, Jr., Raymond M., and Martin, Sharon P., 1983, Molybdenum and other heavy metals of the Mecca Quarry and Logan Quarry Shales: Economic Geology, v. 78 (1983), pp. 132-149, accessed October 30, 2015 at http://dx.doi.org/10.2113/gsecongeo.78.1.132.
 
@@ -67,7 +66,7 @@ Cox, Ronadh, Lowe, Donald R., and Cullers, Robert L., 1995, The influence of sed
 
 Cox, Ronadh, Armstrong, Richard A., and Ashwal, Lewis D., 1998, Sedimentology, geochronology and provenance of the Proterozoic Itremo Group, central Madagascar, and implication for pre-Gondwana palaeogeography: Journal of the Geological Society, London, v. 155 (1998), pp. 1009-1024, accessed October 30, 2015 at http://dx.doi.org/10.1144/gsjgs.155.6.1009.
 
-Cruse, Anna M., and Lyons, Timothy W., 2004, Trace metal records of regional paleoenvironmental variability in Pennsylvanian (Upper Carboniferous) black shales: Chemical Geology, v. 206 (2004), pp. 319‚Äì 345, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2003.12.010.
+Cruse, Anna M., and Lyons, Timothy W., 2004, Trace metal records of regional paleoenvironmental variability in Pennsylvanian (Upper Carboniferous) black shales: Chemical Geology, v. 206 (2004), pp. 319-345, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2003.12.010.
 
 Cubitt, J.M., 1979, The geochemistry, mineralogy and petrology of Upper Paleozoic shales of Kansas: Kansas Geological Survey Bulletin 217, 117 p., accessed October 30, 2015 at http://www.kgs.ku.edu/Publications/Bulletins/217/.
 
@@ -77,12 +76,11 @@ Derkey, Pamela Dunlap, Abercrombie, Frank N., Vuke, Susan M., and Daniel,  John 
 
 Desborough, George A., Poole, Forrest G., Hose, Richard K., and Radtke, Arthur S., 1979, Metals in Devonian kerogenous marine strata at Gibellini and Bisoni properties in southern Fish Creek Range, Eureka County, Nevada: U.S. Geological Survey, Open-File Report 1979-530, 31 p., accessed October 30, 2015 at http://pubs.er.usgs.gov/publication/ofr79530.
 
-Desborough, George A., Poole, Forrest G., and Green, Gregory N., 1981, Metalliferous oil shales in central Montana 
-an northeastern Nevada: U.S. Geological Survey, Open-File Report 1981-121, 14 p., accessed October 30, 2015 at http://pubs.er.usgs.gov/publication/ofr81121.
+Desborough, George A., Poole, Forrest G., and Green, Gregory N., 1981, Metalliferous oil shales in central Montana and northeastern Nevada: U.S. Geological Survey, Open-File Report 1981-121, 14 p., accessed October 30, 2015 at http://pubs.er.usgs.gov/publication/ofr81121.
 
-Dos Anjos, Camilla Wense Dias, Meunier, Alain, Guimar√£es, Edi Mendes, and el Albani, Abderrazzak, 2010, Saponite-rich black shales and nontronite beds of the Permian Irati Formation: sediment sources and thermal metamorphism (Parana Basin, Brazil): Clays and Clay Minerals, v. 58 (5), pp. 606-626, accessed October 30, 2015 at http://dx.doi.org/10.1346/CCMN.2010.0580503.
+Dos Anjos, Camilla Wense Dias, Meunier, Alain, Guimarães, Edi Mendes, and el Albani, Abderrazzak, 2010, Saponite-rich black shales and nontronite beds of the Permian Irati Formation: sediment sources and thermal metamorphism (Paraná Basin, Brazil): Clays and Clay Minerals, v. 58 (5), pp. 606-626, accessed October 30, 2015 at http://dx.doi.org/10.1346/CCMN.2010.0580503.
 
-Doyon, J., 2004, Comparaison de la composition des roches m√©tas√©dimentaires arch√©ennes dans six bassins de la province du Sup√©rieur: une √©tude g√©ochimique et statistique (Comparison of the composition of Archean metasedimentary rocks in Six Basins of the Superior Province: a geochemical and statistical study): M.Sc. thesis, Universit√© du Qu√©bec √† Chicoutimi, 271 p., accessed October 30, 2015 at http://constellation.uqac.ca/693/1/18186288.pdf.
+Doyon, J., 2004, Comparaison de la composition des roches métasédimentaires archéennes dans six bassins de la province du Supérieur: une étude géochimique et statistique (Comparison of the composition of Archean metasedimentary rocks in Six Basins of the Superior Province: a geochemical and statistical study): M.Sc. thesis, Université du Québec à Chicoutimi, 271 p., accessed October 30, 2015 at http://constellation.uqac.ca/693/1/18186288.pdf.
 
 Erikkson, P.G., Reczko, B.F.F., Merkle, R.K.W., Schreiber, U.M., Engelbrecht, J.P., Res, M., and Snyman, C.P., 1994, Early Proterozoic black shales of the Timeball Hill Formation, South Africa: volcanogenic and palaeoenvironmental influences: Journal of African Earth Sciences, v. 18 (1994), pp. 325-337, accessed October 30, 2015 at http://dx.doi.org/10.1016/0899-5362(94)90071-X.
 
@@ -141,7 +139,7 @@ Hemming, S.R., McLennan, S.M., and Hanson, G.N., 1995, Geochemical and Nd/Pb iso
 
 Hennessy, James F., and Mossman, David J., 1996, Geochemistry of Ordovician black shales at Meductic, southern Miramichi Highlands, New Brunswick: Atlantic Geology, v. 32 (1996), pp. 233-245, accessed October 30, 2015 at http://dx.doi.org/10.4138/2089.
 
-Hetzel, Almut, B√∂ttcher, Michael E., Wortmann, Ulrich G., and Brumsack, Hans-J√ºrgen, 2009, Paleo-redox conditions during OAE 2 reflected in Demerara Rise sediment geochemistry (ODP Leg 207): Palaeogeography, Palaeoclimatology, Palaeoecology, v. 273 (2009), pp. 302‚Äì328, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.palaeo.2008.11.005.
+Hetzel, Almut, Böttcher, Michael E., Wortmann, Ulrich G., and Brumsack, Hans-Jürgen, 2009, Paleo-redox conditions during OAE 2 reflected in Demerara Rise sediment geochemistry (ODP Leg 207): Palaeogeography, Palaeoclimatology, Palaeoecology, v. 273 (2009), pp. 302-328, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.palaeo.2008.11.005.
 
 Hofmann, Axel, Bolhar, Robert, Dirks, Paul, and Jelsma, Hielke, 2003, The geochemistry of Archaean shales derived from a Mafic volcanic sequence, Belingwe greenstone belt, Zimbabwe: provenance, source area unroofing and submarine versus subaerial weathering: Geochimica et Cosmochimica Acta, v. 67 (2003), pp. 421-440, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0016-7037(02)01086-4.
 
@@ -159,7 +157,7 @@ Kimura, S., Shikazono, N., Kashiwagi, H., and Nohara, M., 2004, Middle Miocene-E
 
 Komuro, Kosei, and Kajiwara, Yoshimichi, 2003, Paleoceanography and heavy metal enrichment of mudstones in the Green Tuff region, northeastern Japan: Resource Geology, v. 53 (2003), pp. 37-49, accessed October 30, 2015 at http://dx.doi.org/10.1111/j.1751-3928.2003.tb00156.x.
 
-Lacassie, J.P., Herv√©, F., and Roser, B.P., 2006, Sedimentary provenance study of the post-Early Permian to pre-Early Cretaceous metasedimentary Duque de York Complex, Chile: Revista geol√≥gica de Chile, v. 33 (2006), pp. 199-219, accessed October 30, 2015 at http://dx.doi.org/10.4067/S0716-02082006000200001.
+Lacassie, J.P., Hervé, F., and Roser, B.P., 2006, Sedimentary provenance study of the post-Early Permian to pre-Early Cretaceous metasedimentary Duque de York Complex, Chile: Revista geológica de Chile, v. 33 (2006), pp. 199-219, accessed October 30, 2015 at http://dx.doi.org/10.4067/S0716-02082006000200001.
 
 Large, R., 2014, unpublished data: unpublished data.
 
@@ -221,17 +219,17 @@ Nagarajan, Ramasamy, Madhavaraju, Jayagopal, Nagendra, Raghavendra, Armstrong-Al
 
 Nagarajan, Ramasamy, Armstrong-Altrin, John S., Nagendra, Raghavendra, Madhavaraju, Jayagopal, and Moutte, Jacques, 2007, Petrography and geochemistry of terrigenous sedimentary rocks in the Neoproterozoic Rabanpalli Formation, Bhima Basin, Southern India: implications for paleoweathering conditions, provenance and source rock composition: Journal of the Geological Society of India, v. 70 (2007), pp. 297-312.
 
-O‚ÄôBrien, Brian H., 1988, A study of the Meguma terrane in Lunenburg County, Nova Scotia: Geological Survey of Canada, Open File 1823, 139 p., accessed October 30, 2015 at http://dx.doi.org/10.4095/130496.
+O'Brien, Brian H., 1988, A study of the Meguma terrane in Lunenburg County, Nova Scotia: Geological Survey of Canada, Open File 1823, 139 p., accessed October 30, 2015 at http://dx.doi.org/10.4095/130496.
 
 Paikaray, S., Banerjee, S., and Mukherji, S., 2008, Geochemistry of shales from the Paleoproterozoic to Neoproterozoic Vindhyan Supergroup: implications on provenance, tectonics and paleoweathering: Journal of Asian Earth Sciences, v. 32 (2008), pp. 34-48, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.jseaes.2007.10.002.
 
 Pasava, Jan, Hladikova, J., and Dobes, P., 1996, Origin of Proterozoic metal-rich black shales from the Bohemian Massif, Czech Republic: Economic Geology, v. 91 (1996), pp. 63-79, accessed October 30, 2015 at http://dx.doi.org/10.2113/gsecongeo.91.1.63.
 
-Pasava, Jan, Barnes, Sarah-Jane, and Vymazalova, Anna, 2003, The use of mantle normalization and metal ratios in the identification of the sources of platinum-group elements in various metal-rich black shales: Mineralium Deposita, v. 38 (2003), pp. 775‚Äì783, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-003-0366-z.
+Pašava, Jan, Barnes, Sarah-Jane, and Vymazalova, Anna, 2003, The use of mantle normalization and metal ratios in the identification of the sources of platinum-group elements in various metal-rich black shales: Mineralium Deposita, v. 38 (2003), pp. 775‚Äì783, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-003-0366-z.
 
-Pa≈°ava, Jan, Oszczepalski, Slawomir, Du, Andao, 2010, Re-Os age of non-mineralized black shale from the Kupferschiefer, Poland, and implications for metal enrichment: Mineralium Deposita, v. 45 (2010), pp. 189-199, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-009-0269-8.
+Pašava, Jan, Oszczepalski, Slawomir, Du, Andao, 2010, Re-Os age of non-mineralized black shale from the Kupferschiefer, Poland, and implications for metal enrichment: Mineralium Deposita, v. 45 (2010), pp. 189-199, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s00126-009-0269-8.
 
-Patocka, Franticek., and ≈†torch, Petr, 2004, Evolution of geochemistry and depositional settings of Early Palaeozoic siliciclastics of the Barrandian(Tepl√°-Barrandian Unit, Bohemian Massif, Czech Republic): International Journal of Earth Sciences, v. 93 (2004), pp. 728-741, accessed October 30, 2015 at http://dx.doi.org/10.1007/s00531-004-0415-6.
+Patocka, Franticek., and  Štorch, Petr, 2004, Evolution of geochemistry and depositional settings of Early Palaeozoic siliciclastics of the Barrandian(Tepl√°-Barrandian Unit, Bohemian Massif, Czech Republic): International Journal of Earth Sciences, v. 93 (2004), pp. 728-741, accessed October 30, 2015 at http://dx.doi.org/10.1007/s00531-004-0415-6.
 
 Patterson, J.H., Ramsden, A.R., Dale, L.S., and Fardy, J.J., 1986, Geochemistry and mineralogical residences of trace elements in oil shales from Julia Creek, Queensland, Australia: Chemical Geology, v. 55 (1986), pp. 1-16, accessed October 30, 2015 at http://dx.doi.org/10.1016/0009-2541(86)90123-3.
 
@@ -295,7 +293,7 @@ Sinclair, Briony Jean, 1997, Geology and geochemistry of the Que River Shale, we
 
 Slack, J.F., Schmidt, J.M., and Dumoulin, J.A., 2004, Whole rock geochemical data for paleozoic sedimentary rocks of the western Brooks Range, Alaska: U.S. Geological Survey, Open-File Report 2004-1371, online digital release, accessed October 30, 2015 at http://pubs.er.usgs.gov/publication/ofr20041371.
 
-Spalletti, Luis A., Queralt, Ignasi, Matheos, Sergio D., Colombo, Ferr√°n, and Maggi, Jorge, 2008, Sedimentary petrology and geochemistry of siliciclastic rocks from the upper Jurassic Tordillo Formation (Neuqu√©n Basin, western Argentina): implications for provenance and tectonic setting: Journal of South American Earth Sciences, v. 25 (2008), pp. 440-463, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.jsames.2007.08.005.
+Spalletti, Luis A., Queralt, Ignasi, Matheos, Sergio D., Colombo, Ferrán, and Maggi, Jorge, 2008, Sedimentary petrology and geochemistry of siliciclastic rocks from the upper Jurassic Tordillo Formation (Neuqu√©n Basin, western Argentina): implications for provenance and tectonic setting: Journal of South American Earth Sciences, v. 25 (2008), pp. 440-463, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.jsames.2007.08.005.
 
 Stevenson, R.K., 1995, Crust and mantle evolution in the Late Archaean: evidence from a Sm-Nd isotopic study of the North Spirit Lake Greenstone Belt, northwestern Ontario, Canada: Geological Society of America Bulletin, v. 107 (1995), pp. 1458-1467, accessed October 30, 2015 at http://dx.doi.org/10.1130/0016-7606(1995)107<1458:CAMEIT>2.3.CO;2.
 
@@ -314,7 +312,7 @@ Ugidos, J.M., Armenteros, I., Barba, P., Valladares, M.I., and Colmenero, J.R., 
 
 Ugidos, J.M., Valladares, M.I., Barba, P., and Ellam, R.M., 2003, The Upper Neoproterozoic-Lower Cambrian of the Central Iberian Zone, Spain: chemical and isotopic (Sm-Nd) evidence that the sedimentary succession records an inverted stratigraphy of its source: Geochimica et Cosmochimica Acta, v. 67 (2003), pp. 2615-2629, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0016-7037(03)00027-9.
 
-Ugidos, J.M., S√°nchez-Santos, J.M., Barba, P., and Valladares, M.I., 2010, Upper Neoproterozoic series in the Central Iberian, Cantabrian and West Asturian Leonese Zones (Spain): geochemical data and statistical results as evidence for a shared homogenised source area: Precambrian Research, v. 178 (2010), pp. 51-58, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.precamres.2010.01.009.
+Ugidos, J.M., Sánchez-Santos, J.M., Barba, P., and Valladares, M.I., 2010, Upper Neoproterozoic series in the Central Iberian, Cantabrian and West Asturian Leonese Zones (Spain): geochemical data and statistical results as evidence for a shared homogenised source area: Precambrian Research, v. 178 (2010), pp. 51-58, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.precamres.2010.01.009.
 
 Van Baalen, M.R., 2006, Geology and geochemistry of metamorphosed black shales in central Maine: in Gibson, David, Daly, Julia, and Reusch, Douglas, eds., Guidebook for Field Trips in Western MaIne, September 29th to October 1st, 2006, from New England Intercollegiate Geological Conference, 98th Annual Meeting, pp. 217-237, accessed October 30, 2015 at http://vufind.carli.illinois.edu/vf-uiu/Record/uiu_7478928.
 

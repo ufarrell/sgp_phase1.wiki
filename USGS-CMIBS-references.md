@@ -209,7 +209,7 @@ Meyer, F.M., and Robb, L.J., 1996, The geochemistry of black shales from the Chu
 
 Mishra, Meenal, and Sen, Shinjana, 2010, Geochemical signatures of Mesoproterozoic siliciclastic rocks of the Kaimur Group of the Vindhyan Supergroup, Central India: Chinese Journal of Geochemistry, v. 29 (2010), pp. 21-32, accessed October 30, 2015 at http://link.springer.com/article/10.1007/s11631-010-0021-1.
 
-Moisan, A., 1992, Petrochimie des gres de la formation de Bordeleau, Chibougamau, Quebec: M.Sc. thesis, Universit√© du Qu√©bec √† Chicoutimi, 121 p., accessed October 30, 2015 at http://dx.doi.org/10.1522/1473201.
+Moisan, A., 1992, Petrochimie des gres de la formation de Bordeleau, Chibougamau, Quebec: M.Sc. thesis, Université du Québec à Chicoutimi, 121 p., accessed October 30, 2015 at http://dx.doi.org/10.1522/1473201.
 
 Mossman, David J., Gauthier-Lafaye, Francois, and Jackson, Simon E., 2005, Black shales, organic matter, ore genesis and hydrocarbon generation in the Paleoproterozoic Franceville Series, Gabon: Precambrian Research, v. 137 (2005), pp. 253-272, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.precamres.2005.03.005.
 

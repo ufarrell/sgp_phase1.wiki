@@ -1,11 +1,8 @@
-![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
-
 The SGP dataset includes 20811 samples with 518291 results. 64% of the data come from 160 published sources (https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references). The remaining 36% are from unpublished sources, including new and legacy data. The samples come from 942 individual sites, from 46 countries (map, graph). 84% of samples were from the Neoproterozoic-Paleozoic, consistent with the Phase 1 goals. 64% of samples are fine grained siliciclastic rocks (shale, mudstone or siltstone). 
 
 Of the 20811 samples, 19672 have associated data: some samples from active projects did not yet have data at the time of the Phase 1 freeze. 
 
-
-
+![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
 
 ### Sample
 
@@ -22,9 +19,9 @@ Fossils are stored verbatim at whatever level of detail the contributors provide
 
 ### Interpreted Age 
 
-Interpreted age is a numerical estimate for the age of each sample in millions of years (Ma). This age estimate is necessary for many of the research goals of the SGP consortium (e.g., Mehra et al., in prep-review). Whenever possible the original authors, who are most familiar with the samples and sections, are asked to provide the interpreted age. They can use whatever method they feel most comfortable with, for example ages may be estimated based on assumed sedimentation rates and linear interpretation, or groups of samples can be assigned one age based on proximity to any available time markers. A justification is required for each age provided, which may be used in the future to refine ages further. 
+Interpreted age is a numerical estimate for the age of each sample in millions of years (Ma). This age estimate is necessary for many of the research goals of the SGP consortium. Whenever possible the original authors, who are most familiar with the samples and sections, are asked to provide the interpreted age. They can use whatever method they feel most comfortable with, for example ages may be estimated based on assumed sedimentation rates and linear interpretation, or groups of samples can be assigned one age based on proximity to any available time markers. A justification is required for each age provided, which may be used in the future to refine ages further. 
 
-Maximum and minimum ages can also be stored, and indeed, are critical for the type of re-weighted bootstrap analyses employed by many SGP Working Groups (Mehra et al., in review-prep). The formal geological age name is recorded separately (see geological context below).
+Maximum and minimum ages can also be stored, and indeed, are critical for the type of re-weighted bootstrap analyses employed by many SGP Working Group. The formal geological age name is recorded separately (see geological context below).
 
 ### Geography
 
@@ -38,9 +35,9 @@ Sites in the context of SGP are currently classified into
 
 The majority of sites are single outcrop sections or cores. The same site may be sampled multiple times and therefore sites are linked to samples through the collecting event table, which stores the date of collection (if available) and is linked in turn to collectors. 
 
-This section of the database is primarily modeled on Specify6 (REF), with the addition of two tables which are relevant to the geology of the location: basin and craton_terrane. The former records details of the sedimentary basin, including basin type and name, and the latter records the craton or terrane where the site is located (e.g. Laurentia, Avalonia). Basin types were originally based the Richardson-Tellus classification but after observing the types of basins submitted by Collaborative Team members, and in discussion with SGP team members with expertise in basin analysis, they were simplified to the following list: back-arc, fore-arc, peripheral foreland , retro-arc foreland , intracratonic sag, passive margin, rift, and wrench. 
+This section of the database is primarily modeled on [Specify6](https://www.specifysoftware.org/specify-6-schema/), with the addition of two tables which are relevant to the geology of the location: basin and craton_terrane. The former records details of the sedimentary basin, including basin type and name, and the latter records the craton or terrane where the site is located (e.g. Laurentia, Avalonia). Basin types were originally based the Richardson-Tellus classification but after observing the types of basins submitted by Collaborative Team members, and in discussion with SGP team members with expertise in basin analysis, they were simplified to the following list: back-arc, fore-arc, peripheral foreland , retro-arc foreland , intracratonic sag, passive margin, rift, and wrench. 
 
-Sites have a locality description, higher level geography (country, state/province, county) and coordinates which are stored verbatim and as decimal latitude and decimal longitude. If coordinates are not provided then the site is georeferenced according to georeferencing best-practices (Georeferencing Quick Reference Guide Version 2012-10-08). 
+Sites have a locality description, higher level geography (country, state/province, county) and coordinates which are stored verbatim and as decimal latitude and decimal longitude. If coordinates are not provided then the site is georeferenced according to [georeferencing best-practices](https://www.idigbio.org/wiki/images/1/1e/GeoreferencingQuickReferenceGuide.pdf)
 
 Sites are also categorized into three low-grade metamorphic bins, which are roughly based on metapelite zones: 
 

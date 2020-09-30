@@ -6,7 +6,7 @@ Abre, P., Cingolani, C., Zimmermann, U., Cairncross, B., and Chemale Jr., F., 20
 
 Adams, C.J., Cluzel, D., and Griffin, W.L., 2009, Detrital-zircon ages and geochemistry of sedimentary rocks in basement Mesozoic terranes and their cover rocks in New Caledonia, and provenances at the eastern Gondwanaland margin: Australian Journal of Earth Sciences, v. 56 (8), pp. 1023-1047, accessed October 30, 2015 at http://dx.doi.org/10.1080/08120090903246162.
 
-Alberdi-Genolet, Margarita, and Tocco, Rafael, 1999, Trace metals and organic geochemistry of the Machiques Member (Aptian - Albian) and La Luna Formation (Cenomanian - Campanian), Venezuela: Chemical Geology, v. 160 (1999), pp. 19‚Äì38, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(99)00044-3.
+Alberdi-Genolet, Margarita, and Tocco, Rafael, 1999, Trace metals and organic geochemistry of the Machiques Member (Aptian - Albian) and La Luna Formation (Cenomanian - Campanian), Venezuela: Chemical Geology, v. 160 (1999), pp. 19-38, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(99)00044-3.
 
 Algeo, Thomas J., and Maynard, J. Barry, 2004, Trace-element behavior and redox facies in core shales of Upper Pennsylvanian Kansas-type cyclothems: Chemical Geology, v. 206 (2004), pp. 289-318, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2003.12.009.
 

@@ -1,3 +1,5 @@
+CMIBS published studies with data included in Phase 1
+
 Abanda, P.A., and Hannigan, R.E., 2006, Effect of diagenesis on trace element partitioning in shales: Chemical Geology, v. 230 (2006), pp. 42-59, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.chemgeo.2005.11.011.
 
 Abre, P., Cingolani, C., Zimmermann, U., Cairncross, B., and Chemale Jr., F., 2011, Provenance of Ordovician clastic sequences of the San Rafael Block (Central Argentina), with emphasis on the Ponón Trehué Formation: Gondwana Research, v. 19 (2011), pp. 275-290, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.gr.2010.05.013.

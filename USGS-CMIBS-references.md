@@ -54,8 +54,6 @@ Cingolani, Carlos Alberto, Manassero, Marcelo, and Abre, Paulina, 2003,  Composi
 
 Clarke, D. B., and Halliday, A. N., 1980, Strontium isotope geology of the South Mountain Batholith, Nova Scotia: Geochimica et Cosmochimica Acta, v. 44 (1980), pp. 1045-1058, accessed October 30, 2015 at http://dx.doi.org/10.1016/0016-7037(80)90058-7.
 
-Stanley, Clifford R., and Gemmell, J. Bruce, 1995, Lithogeochemical exploration for metasomatic alteration zones using Pearce element ratios: Heliyer case study: in Studies of VHMS-related alteration: geochemical and mineralogical vectors to ore; AMIRA/ARC project P439, Report 1, November 1995, Centre for Ore Deposit and Exploration Studies, University of Tasmania, pp. 119-123, accessed October 30, 2015 at http://www.utas.edu.au/__data/assets/pdf_file/0018/270009/P439_01_Nov_1995.pdf.
-
 Coveney, Jr., Raymond M., and Martin, Sharon P., 1983, Molybdenum and other heavy metals of the Mecca Quarry and Logan Quarry Shales: Economic Geology, v. 78 (1983), pp. 132-149, accessed October 30, 2015 at http://dx.doi.org/10.2113/gsecongeo.78.1.132.
 
 Coveney, Jr., Raymond M., Leventhal, Joel S., Glascock, Michael D., and Hatch, Joseph R., 1987, Origins of metals and organic matter in the Mecca Quarry Shale Member and stratigraphically equivalent beds across the Midwest: Economic Geology, v. 82 (1987), pp. 915-933, accessed October 30, 2015 at http://dx.doi.org/10.2113/gsecongeo.82.4.915.
@@ -88,9 +86,9 @@ Erikkson, P.G., Reczko, B.F.F., Merkle, R.K.W., Schreiber, U.M., Engelbrecht, J.
 
 Eriksson, K.A., Taylor, S.R., and Korsch, R.J., 1992, Geochemistry of 1.8-1.67 Ga mudstones and siltstones from the Mount Isa Inlier, Queensland Australia: provenance and tectonic implications: Geochimica et Cosmochimica Acta, v. 56 (1992), pp. 899-909, accessed October 30, 2015 at http://dx.doi.org/10.1016/0016-7037(92)90035-H.
 
-Faure, K., Armstrong, R.A., Harris, C., and Willis, J.P., 1996, Provenance of mudstones in the Karoo Supergroup of the Ellisras Basin, South Africa: geochemical evidence: Journal of African Earth Sciences, v. 23 (1996), pp. 189-204, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0899-5362(96)00061-9.
-
 Ewers, G.R., and Higgins, N.C., 1985, Geochemistry of the Early Proterozoic metasedimentary rocks of the alligator rivers region, Northern Territory, Australia: Precambrian Research, v. 29 (1985), pp. 331-357, accessed October 30, 2015 at http://dx.doi.org/10.1016/0301-9268(85)90042-7.
+
+Faure, K., Armstrong, R.A., Harris, C., and Willis, J.P., 1996, Provenance of mudstones in the Karoo Supergroup of the Ellisras Basin, South Africa: geochemical evidence: Journal of African Earth Sciences, v. 23 (1996), pp. 189-204, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0899-5362(96)00061-9.
 
 Fatimah, and Ward, C.R., 2009, Mineralogy and organic petrology of oil shales in the Sangkarewang Formation, Ombilin Basin, West Sumatra, Indonesia: International Journal of Coal Geology, v. 77 (2009), pp. 424-435, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.coal.2008.04.005.
 
@@ -120,9 +118,11 @@ Gibbs, Allan K., Montgomery, Carla W., O'Day, Peggy A., and Erslev, Eric A., 198
 
 Gill, J.B., Hiscott, R.N., and Vidal, Ph., 1994, Turbidite geochemistry and evolution of the Izu-Bonin arc and continents: Lithos, v. 33 (1994), pp. 135-168, accessed October 30, 2015 at http://dx.doi.org/10.1016/0024-4937(94)90058-2.
 
-Glasmacher, U. A., Zentilli, M., and Ryan, R., 2003, Nitrogen distribution in Lower Paleozoic slates/phyllites of the Meguma Supergroup, Nova Scotia, Canada; implications for Au and Zn-Pb mineralization and exploration: Chemical Geology, v. 194 (2003), pp. 297‚Äì329, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(02)00322-4.
+Glasmacher, U. A., Zentilli, M., and Ryan, R., 2003, Nitrogen distribution in Lower Paleozoic slates/phyllites of the Meguma Supergroup, Nova Scotia, Canada; implications for Au and Zn-Pb mineralization and exploration: Chemical Geology, v. 194 (2003), pp. 297-329, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0009-2541(02)00322-4.
 
 Glikson, M., Chappell, B.W., Freeman, R.S., and Webber, E., 1985, Trace elements in oil shales, their source and organic association with particular reference to Australian deposits: Chemical Geology, v. 53 (1985), pp. 155-174, accessed October 30, 2015 at http://dx.doi.org/10.1016/0009-2541(85)90028-2.
+
+Goodfellow, Wayne D., 2000, Anoxic conditions in the Aldridge Basin during formation of the Sullivan Zn-Pb deposit: Implications for the genesis of massive sulphides and distal hydrothermal sediments: in Lydon, J.W., H√∂y, T., Slack, J.F., and Knapp, M.E., eds., The geological environment of the Sullivan deposit, British Columbia:  Geological Association of Canada, Mineral Deposits Division, Special Publication No. 1, pp. 218-250, accessed October 30, 2015 at http://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=223299.
 
 Goodfellow, Wayne D., Peter, Jan M., Winchester, J.A., and van Staal, C.R., 2003, Ambient marine environment and sediment provenance during formation of massive sulfide deposits in the Bathurst Mining Camp: importance of reduced bottom waters to sulfide precipitation preservation: in Goodfellow, W.D., McCutcheon, S.R., and Peter, J.M., eds., Massive sulfide deposits of the Bathurst Mining Camp, New Brunswick, and northern Maine: Economic Geology, Monograph 11, pp. 129-156, accessed October 30, 2015 at http://dx.doi.org/10.5382/Mono.11.08.
 
@@ -182,10 +182,6 @@ Lewis, Stephen Edward, Henderson, Robert A., Dickens, Gerald R., Shields, Graham
 Li, Quigen, Liu, Shuwen, Han, Baofu, Zhang, Jian, and Chu, Zhuyin, 2005, Geochemistry of metasedimentary rocks of the Proterozoic Xingxingxia Complex: implications for provenance and tectonic setting of the eastern segment of the central Tianshan tectonic zone, northwestern China: Canadian Journal of Earth Sciences, v. 42 (2005), pp. 287-306, accessed October 30, 2015 at http://dx.doi.org/10.1139/E05-011.
 
 Lipinski, Marcus, Warning, Birgit, and Brumsack, Hans-Jurgen, 2003, Trace metal signatures of Jurassic/Cretaceous black shales from Norwegian Shelf and Barents Sea: Palaeogeography, Palaeoclimatology, Palaeoecology, v. 190 (2003), pp. 459-475, accessed October 30, 2015 at http://dx.doi.org/10.1016/S0031-0182(02)00619-3.
-
-Goodfellow, Wayne D., 2000, Anoxic conditions in the Aldridge Basin during formation of the Sullivan Zn-Pb deposit: Implications for the genesis of massive sulphides and distal hydrothermal sediments: in Lydon, J.W., H√∂y, T., Slack, J.F., and Knapp, M.E., eds., The geological environment of the Sullivan deposit, British Columbia:  Geological Association of Canada, Mineral Deposits Division, Special Publication No. 1, pp. 218-250, accessed October 30, 2015 at http://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=223299.
-
-Slack, J.F., and H√∂y, T., 2000, Geochemistry and provenance of clastic metasedimentary rocks of the Aldridge and Fort Steele Formations, Purcell Supergroup, southeastern British Columbia: in Lydon, J.W., H√∂y, T., Slack, J.F., and Knapp, M.E., eds., The geological environment of the Sullivan deposit, British Columbia:  Geological Association of Canada, Mineral Deposits Division, Special Publication No. 1, pp. 180-201, accessed October 30, 2015 at http://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=223299.
 
 Manassero, M.J., Cingolani, C.A., and Abre, Paulina, 2009, A Silurian-Devonian marine platform-deltaic system in the San Rafael Block, Argentine Precordillera-Cuyania terrane: lithofacies and provenance: in K√∂nigshof, P., ed., Devonian change: case studies in palaeogeography and palaeoecology, Geological Society, Special Publications 314, pp. 215-240, accessed October 30, 2015 at http://dx.doi.org/10.1144/SP314.12.
 
@@ -293,9 +289,13 @@ Sifeta, K., Roser, B.P., and Kimura, J.-I., 2005, Geochemistry, provenance, and 
 
 Sinclair, Briony Jean, 1997, Geology and geochemistry of the Que River Shale, western Tasmania: B.Sc. thesis, Centre for Ore Deposit and Exploration Studies (CODES), University of Tasmania, 86 p., accessed October 30, 2015 at http://eprints.utas.edu.au/11648/1/front-Sinclair,_J.S.,_BSc_(Hons)_thesis,_1994.pdf.
 
+Slack, J.F., and Höy, T., 2000, Geochemistry and provenance of clastic metasedimentary rocks of the Aldridge and Fort Steele Formations, Purcell Supergroup, southeastern British Columbia: in Lydon, J.W., Höy, T., Slack, J.F., and Knapp, M.E., eds., The geological environment of the Sullivan deposit, British Columbia:  Geological Association of Canada, Mineral Deposits Division, Special Publication No. 1, pp. 180-201, accessed October 30, 2015 at http://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=223299.
+
 Slack, J.F., Schmidt, J.M., and Dumoulin, J.A., 2004, Whole rock geochemical data for paleozoic sedimentary rocks of the western Brooks Range, Alaska: U.S. Geological Survey, Open-File Report 2004-1371, online digital release, accessed October 30, 2015 at http://pubs.er.usgs.gov/publication/ofr20041371.
 
 Spalletti, Luis A., Queralt, Ignasi, Matheos, Sergio D., Colombo, Ferrán, and Maggi, Jorge, 2008, Sedimentary petrology and geochemistry of siliciclastic rocks from the upper Jurassic Tordillo Formation (Neuqu√©n Basin, western Argentina): implications for provenance and tectonic setting: Journal of South American Earth Sciences, v. 25 (2008), pp. 440-463, accessed October 30, 2015 at http://dx.doi.org/10.1016/j.jsames.2007.08.005.
+
+Stanley, Clifford R., and Gemmell, J. Bruce, 1995, Lithogeochemical exploration for metasomatic alteration zones using Pearce element ratios: Heliyer case study: in Studies of VHMS-related alteration: geochemical and mineralogical vectors to ore; AMIRA/ARC project P439, Report 1, November 1995, Centre for Ore Deposit and Exploration Studies, University of Tasmania, pp. 119-123, accessed October 30, 2015 at http://www.utas.edu.au/__data/assets/pdf_file/0018/270009/P439_01_Nov_1995.pdf.
 
 Stevenson, R.K., 1995, Crust and mantle evolution in the Late Archaean: evidence from a Sm-Nd isotopic study of the North Spirit Lake Greenstone Belt, northwestern Ontario, Canada: Geological Society of America Bulletin, v. 107 (1995), pp. 1458-1467, accessed October 30, 2015 at http://dx.doi.org/10.1130/0016-7606(1995)107<1458:CAMEIT>2.3.CO;2.
 

@@ -1,10 +1,9 @@
-The SGP dataset includes 20811 samples with 518291 results. 64% of the data come from 160 published sources (https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references). The remaining 36% are from unpublished sources, including new and legacy data. The samples come from 942 individual sites, from 46 countries (map, graph). 84% of samples were from the Neoproterozoic-Paleozoic, consistent with the Phase 1 goals. 64% of samples are fine grained siliciclastic rocks (shale, mudstone or siltstone). 
+## Simplified diagram of the SGP database
 
-Of the 20811 samples, 19672 have associated data: some samples from active projects did not yet have data at the time of the Phase 1 freeze. 
 
 ![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
 
-### Sample
+## Sample
 
 The primary sample-level details in the database are 
 
@@ -17,13 +16,13 @@ Lithology is separated into basic rock type (e.g. shale, limestone) with the opt
 Fossils are stored verbatim at whatever level of detail the contributors provide (this could be anything from ‘shells’ to a full species level identification). Verbatim names are linked to a dictionary with a formal taxonomic name and Paleobiology Database (PBDB) identifiers where possible. 
 
 
-### Interpreted Age 
+## Interpreted Age 
 
 Interpreted age is a numerical estimate for the age of each sample in millions of years (Ma). This age estimate is necessary for many of the research goals of the SGP consortium. Whenever possible the original authors, who are most familiar with the samples and sections, are asked to provide the interpreted age. They can use whatever method they feel most comfortable with, for example ages may be estimated based on assumed sedimentation rates and linear interpretation, or groups of samples can be assigned one age based on proximity to any available time markers. A justification is required for each age provided, which may be used in the future to refine ages further. 
 
 Maximum and minimum ages can also be stored, and indeed, are critical for the type of re-weighted bootstrap analyses employed by many SGP Working Group. The formal geological age name is recorded separately (see geological context below).
 
-### Geography
+## Geography
 
 Sites in the context of SGP are currently classified into 
 
@@ -35,7 +34,18 @@ Sites in the context of SGP are currently classified into
 
 The majority of sites are single outcrop sections or cores. The same site may be sampled multiple times and therefore sites are linked to samples through the collecting event table, which stores the date of collection (if available) and is linked in turn to collectors. 
 
-This section of the database is primarily modeled on [Specify6](https://www.specifysoftware.org/specify-6-schema/), with the addition of two tables which are relevant to the geology of the location: basin and craton_terrane. The former records details of the sedimentary basin, including basin type and name, and the latter records the craton or terrane where the site is located (e.g. Laurentia, Avalonia). Basin types were originally based the Richardson-Tellus classification but after observing the types of basins submitted by Collaborative Team members, and in discussion with SGP team members with expertise in basin analysis, they were simplified to the following list: back-arc, fore-arc, peripheral foreland , retro-arc foreland , intracratonic sag, passive margin, rift, and wrench. 
+This section of the database is primarily modeled on [Specify6](https://www.specifysoftware.org/specify-6-schema/), with the addition of two tables which are relevant to the geology of the location: basin and craton_terrane. The former records details of the sedimentary basin, including basin type and name, and the latter records the craton or terrane where the site is located (e.g. Laurentia, Avalonia). 
+
+Basin types were originally based the Richardson-Tellus classification but after observing the types of basins submitted by Collaborative Team members, and in discussion with SGP team members with expertise in basin analysis, they were simplified to the following list: 
+
+* back-arc
+* fore-arc
+* peripheral foreland
+* retro-arc foreland
+* intracratonic sag
+* passive margin
+* rift
+* wrench
 
 Sites have a locality description, higher level geography (country, state/province, county) and coordinates which are stored verbatim and as decimal latitude and decimal longitude. If coordinates are not provided then the site is georeferenced according to [georeferencing best-practices](https://www.idigbio.org/wiki/images/1/1e/GeoreferencingQuickReferenceGuide.pdf)
 
@@ -46,35 +56,41 @@ Sites are also categorized into three low-grade metamorphic bins, which are roug
 * Epizone: Ro>4, CAI =5, KI<0.25, greenschist facies, low-grade
 
 
-### Geological context
+## Geological context
 
 The geological context brings together details of the lithostratigraphical unit (e.g. formation name), the geological age, the depositional environment and biostratigraphy. Geological context is related to the site via the sample. Multiple samples from a site, or closely related sites, may have the same geological context. 
-Geological Age
-The geological age is stored verbatim, in whatever system, local or international, that the author or contributor has used. All ages are also converted to international ages, with names constrained using a dictionary based on the International Commission on Stratigraphy (ICS) International Chronostratigraphic Chart (REF). 
-Lithostratigraphy
+
+### Geological Age
+The geological age is stored verbatim, in whatever system, local or international, that the author or contributor has used. All ages are also converted to international ages, with names constrained using a dictionary based on the International Commission on Stratigraphy (ICS) International Chronostratigraphic Chart (REF).
+
+### Lithostratigraphy
 Lithostratigraphical names were imported from Macrostrat in 2015 (see Peters et al. 2018,  section 2.5 Lithostratigraphic Names and Hierarchies for details). New names are added in the same format, and where possible identifiers are stored from national stratigraphic databases such as the British Geological Survey Lexicon of Named Stratigraphic Units, Canadian Weblex and Australian Stratigraphic Units database. Verbatim lithostratigraphic names are also stored, and may contain additional details, in particular in the case of USGS NGDB samples.
-Biostratigraphy
+
+**Biostratigraphy**
 The biostratigraphical information provided by authors is recorded verbatim, and if possible linked to a table of formal biozone names.
-Depositional environment
+
+**Depositional environment**
 Contributors are asked to classify their samples into one of the following depositional environmental bins, with 1-3 based on Canfield et al. 2008 and subsequently Sperling et al. 2015:
 
-Inner Shelf: Shale interbedded with abundant shallow-water indicators. This includes clastic beds with wave-generated sedimentary structures as well as shallow-water carbonates such as stromatolites, oolites, and rip-up conglomerates. Evidence of exposure—i.e. mudcracks, karsting, teepee structures—are often in relatively close stratigraphic proximity on the meters to 10s of meters scale.
+* Inner Shelf: Shale interbedded with abundant shallow-water indicators. This includes clastic beds with wave-generated sedimentary structures as well as shallow-water carbonates such as stromatolites, oolites, and rip-up conglomerates. Evidence of exposure—i.e. mudcracks, karsting, teepee structures—are often in relatively close stratigraphic proximity on the meters to 10s of meters scale.
 
-Outer Shelf: Shale from sequences that generally show little wave activity, but with occasional evidence for storm and/or wave activity, such as hummocky cross-stratified sands encased in shales. Evidence for exposure is not in close stratigraphic proximity.
+* Outer Shelf: Shale from sequences that generally show little wave activity, but with occasional evidence for storm and/or wave activity, such as hummocky cross-stratified sands encased in shales. Evidence for exposure is not in close stratigraphic proximity.
 
-Basinal: Shale from successions with no evidence for any storm and/or wave activity for an appreciable (i.e. >50 m) stratigraphic distance. Generally located considerably basin-ward of shallower-water facies.
+* Basinal: Shale from successions with no evidence for any storm and/or wave activity for an appreciable (i.e. >50 m) stratigraphic distance. Generally located considerably basin-ward of shallower-water facies.
 
-Lacustrine
+* Lacustrine
 
-Fluvial
+* Fluvial
 
 These bins and descriptions are shale-centric, in keeping with the Phase 1 goals. These will require updating during Phase 2, when there is planned to be a greater emphasis on carbonate data. 
 
-In addition, contributors have the opportunity to provide any other details that may be relevant in a notes field. 
-Analyses
+In addition, contributors have the opportunity to provide any other details that may be relevant in a notes field.
 
-The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex, and requires users to be alert to the determination unit. 
-Batch
+## ### Analytical data
+
+The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex, and requires users to be alert to the determination unit.
+ 
+### Batch
 Samples are grouped into batches, which are analyzed at a particular place on a particular date, or within a range of dates. The same sample may be part of several batches - e.g. in one batch sent for analysis at LabA in March 2020? , and in a second batch sent for analysis at LabB in December. Commercial analytical labs usually have their own identifiers (e.g. VAN numbers for results from Bureau Veritas) which are also stored in this table.
 Analysis
 Each batch may include one or more kinds of analysis e.g. isotopic and trace element analysis. In detail, each analysis includes three types of information about the experimental method: the preparation type (in SGP we are most concerned with the material the sample is powdered with e.g. Tungsten carbide shatterbox), an experimental method (e.g. a three-acid digestion) and an analytical method (e.g. ICP:MS). Controlled vocabularies were initially based on EarthChem lists, but additions were required in order to take into account the level of detail needed for SGP research. 

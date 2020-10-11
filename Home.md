@@ -7,7 +7,6 @@ There are three primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_sgp_ngdb_cmibs_legend2.png)
 
-
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/lithologies.png)
 
 # SGP
@@ -15,8 +14,6 @@ There are three primary sources of data:
 [SGP database description](https://github.com/ufarrell/sgp_phase1/wiki/Database-description)
 
 [SGP data](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data)
-
-[Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references)
 
 [SGP data collection](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-collection)
 

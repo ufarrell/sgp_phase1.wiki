@@ -4,7 +4,7 @@ Phase 1 of the data collection ended in August 2019.  A static version of the da
 
 There are three primary sources of data: curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators) and data from two USGS databases: [USGS National Geochemical Database: Rock (NGDB)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB), and the [Critical Metals in Black Shale project (CMIBS)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS). 
 
-![lithologies](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
 
 ### SGP
 The SGP portion of the total data includes 20811 samples with 518291 results. 64% of the data come from [160 published sources](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references). The remaining 36% are from unpublished sources, including new and legacy data provided by [SGP collaborators](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators)

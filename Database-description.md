@@ -123,7 +123,9 @@ Analyses may be run by and/or provided by a person. The former concept is useful
 
 ### Results
 
-Each analysis can produce data for a suite of analytes with different detection limits. Lower and upper detection limits and the analyte measured are stored in the analyte_determination_limits table. Finally, the raw results are stored in the analyte_determination table, with their associated units. Uncertainty details, such as standard error and standard deviation, are also stored in this table. However, note that this kind of information is rarely reported in published data tables. Additional and less structured information about precision and accuracy can be found in the analysis notes, on the analysis table. These are often cut directly from the methods section of a paper. 
+Each analysis can produce data for a suite of analytes with different detection limits. Lower and upper detection limits and the analyte measured are stored in the analyte_determination_limits table. Finally, the raw results are stored in the analyte_determination table, with their associated units. 
+
+Uncertainty details, such as standard error and standard deviation, are also stored in this table. However, note that this kind of information is rarely reported in published data tables. Additional (and less structured) information about precision and accuracy can be found in the analysis notes, on the analysis table. These are often copied directly from the methods section of a paper. 
 
 If the results are published, they are linked directly to a reference work on an individual basis so a fine level distinction can be made between published and related unpublished data from the same samples. 
 

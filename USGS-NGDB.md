@@ -4,9 +4,7 @@ Details of USGS National Geochemical Database: Rock available here: https://mrda
 
 ### Data summary
 
-48234 samples with 1769696 results
-
-99% of samples are from the United States
+48234 samples with 1769696 results from the United States.
 
 19% are sandstone, and 13% are shale. 29% do not have a specific lithology (although lithological details may be available in verbatim fields).
 

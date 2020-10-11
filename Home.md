@@ -35,7 +35,7 @@ Of the 20811 samples, 19672 have associated data: some samples from active proje
 
 [Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references)
 
-[SGP Collaborative Team](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators) 
+[SGP collaborators](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators) 
 
 # USGS
 

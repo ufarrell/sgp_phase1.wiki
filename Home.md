@@ -5,7 +5,7 @@ Phase 1 of the data collection ended in August 2019.  A static version of the da
 There are three primary sources of data: 
 * SGP: curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators)
 * USGS-NGDB: a subset of data from the [USGS National Geochemical Database: Rock (NGDB)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB)
-* USGS-CMIBS: a subset of data from the USGS [Critical Metals in Black Shale project (CMIBS)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS). 
+* USGS-CMIBS: a subset of data from the [USGS Critical Metals in Black Shale project (CMIBS)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS). 
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
 

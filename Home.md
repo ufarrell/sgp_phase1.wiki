@@ -7,6 +7,11 @@ There are three primary sources of data:
 * USGS-NGDB: a subset of data from the [USGS National Geochemical Database: Rock (NGDB)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-NGDB)
 * USGS-CMIBS: a subset of data from the [USGS Critical Metals in Black Shale project (CMIBS)](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS). 
 
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_sgp_ngdb_cmibs_legend2.png)
+
+
+### Lithologies
+
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
 
 # SGP

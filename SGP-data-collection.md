@@ -28,7 +28,7 @@ Data is cleaned before import, to make sure formatting is correct and dictionary
 
 ### Analytical data
 
-Analytical data is received or extracted from published studies in multiple formats, although we encourage contributors to send csv or excel files. Data sheets are vetted and cross checked against published tables, and if there are obvious inconsistencies then the contributors are asked for clarification and we make any corrections necessary. 
+Analytical data is received or extracted from published studies in multiple formats, although we encourage contributors to send CSV files. Data sheets are vetted and cross checked against published tables, and if there are obvious inconsistencies then the contributors are asked for clarification and we make any corrections necessary. 
 
 In the absence of obvious errors, however, the SGP view is that contributors will know their own samples and data best, and we accept data as it is submitted. 
 

@@ -1,6 +1,4 @@
-Welcome to the SGP Phase 1 wiki
-
-Phase 1 of the data collection ended in August 2019.  A static version of the database was archived, and made available to collaborators through the [website](http://sgp-search.io/) and via tailored queries. The Phase 1 data freeze includes 82578 samples, with 2701236 analytical results. 
+Phase 1 of the SGP data collection ended in August 2019.  A static version of the database was archived, and made available to collaborators through the [website](http://sgp-search.io/) and via tailored queries. The Phase 1 data freeze includes 82578 samples, with 2701236 analytical results. 
 
 There are three primary sources of data: 
 * SGP: curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators)

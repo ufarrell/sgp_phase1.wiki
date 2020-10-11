@@ -8,8 +8,9 @@ Details of USGS National Geochemical Database: Rock available here: https://mrda
 
 Of those samples:
 99% are from the United States
-19% are sandstone, and 13% are shale
-29% do not have a specific lithology (although lithological details may be available in verbatim fields)
+
+19% are sandstone, and 13% are shale. 29% do not have a specific lithology (although lithological details may be available in verbatim fields).
+
 39% are from the Paleozoic, 25% from the Mesozoic and 33% from the Cenozoic. 
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_ngdbrock.png)

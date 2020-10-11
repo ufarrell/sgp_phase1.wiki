@@ -3,7 +3,13 @@ USGS-CMIBS includes predominantly Phanerozoic shale data from all continents.
 Detailed metadata can be found here: https://www.sciencebase.gov/catalog/item/59de7494e4b05fe04ccd3a47
 
 ### Data summary
-USGS CMIBS includes 12797 samples with 409188 results. The samples are from 45 countries, with 40% from Canada, 27% from the United States and 13% from Australia. The majority of samples are fine-grained siliciclastic sediments (69% shale, mudstone, siltstone or argillite). 60% of samples with interpreted age are from the Palaeozoic, 24% from the Mesozoic, 2% from the Cenozoic and 15% are Precambrian. 
+USGS CMIBS includes 12797 samples with 409188 results. 
+
+The samples are from 45 countries, with 40% from Canada, 27% from the United States and 13% from Australia. 
+
+The majority of samples are fine-grained siliciclastic sediments (69% shale, mudstone, siltstone or argillite). 
+
+60% of samples with interpreted age are from the Palaeozoic, 24% from the Mesozoic, 2% from the Cenozoic and 15% are Precambrian. 
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_cmibs.png)
 
@@ -16,7 +22,7 @@ CMIBS samples have been associated with Macrostrat continuous-time age models wh
 
 
 ### Data entry
-Each sample in CMIBS has a ‘best value’ result per analyte, where multiple values were originally available (REF). The choice of ‘best value’ was made using a rubric which included consideration of the sample weight, the sample ‘decomposition’ (e.g. full vs. partial acid digestion), the instruments used in the analysis and the detection limits (Granitto et al. 2013). The values are included as both elemental data and as oxides, where relevant (e.g. Al and Al2O3). Both were incorporated into the database. This is in contrast to SGP data, which only includes the original measured value.
+Each sample in CMIBS has a ‘best value’ result per analyte, where multiple values were originally available ([Granitto et al. 2017](https://www.sciencebase.gov/catalog/item/59de7494e4b05fe04ccd3a47)). The choice of ‘best value’ was made using a rubric which included consideration of the sample weight, the sample ‘decomposition’ (e.g. full vs. partial acid digestion), the instruments used in the analysis and the detection limits (Granitto et al. 2013). The values are included as both elemental data and as oxides, where relevant (e.g. Al and Al2O3). Both were incorporated into the database. This is in contrast to SGP data, which only includes the original measured value.
 
 An effort was made to match most USGS CMIBS columns to SGP columns (see table below), but in some cases compromises were required e.g. concatenating data 
  into one SGP column. In most cases if a column was omitted it did not contain any values (all NULL). Where information was particularly important (e.g. stratigraphical names) the data was cleaned so that it could be matched to the existing dictionaries, although verbatim was also included.

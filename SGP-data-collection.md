@@ -19,7 +19,7 @@ Contributors are encouraged to fill context sheets as completely as possible, an
 * depositional environment bin
 * interpreted age 
 
-For a variety of reasons contributors do not always fill out every column, which has implications for searching and parsing the data. We recommend that users are liberal with their search terms to start, before applying stringent filters.
+For a variety of reasons contributors do not always fill out every column, which has implications for searching and parsing the data. We recommend that users are liberal with their search terms to start, before applying more stringent filters.
 
 Verbatim information is entered alongside dictionary-matched information in several cases, in particular for lithostratigraphic names, geological ages, depositional environment and lithology.
 

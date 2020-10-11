@@ -28,7 +28,7 @@ Of the 20811 samples, 19672 have associated data: some samples from active proje
 
 [SGP data collection](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-collection)
 
-[SGP data model](https://github.com/ufarrell/sgp_phase1/wiki/SGP-database-diagram)
+[SGP database description](https://github.com/ufarrell/sgp_phase1/wiki/Database-description)
 
 [Published studies with data curated for SGP](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references)
 

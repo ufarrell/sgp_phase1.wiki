@@ -9,7 +9,8 @@ There are three primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
 
-### SGP
+# SGP
+
 The SGP portion of the total data includes 20811 samples with 518291 results. 
 
 * 64% of the data come from [160 published sources](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references).
@@ -33,7 +34,7 @@ Of the 20811 samples, 19672 have associated data: some samples from active proje
 
 [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators) 
 
-## USGS
+# USGS
 
 [USGS CMIBS](https://github.com/ufarrell/sgp_phase1/wiki/USGS-CMIBS)
 

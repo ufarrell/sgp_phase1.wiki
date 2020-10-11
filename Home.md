@@ -10,8 +10,6 @@ There are three primary sources of data:
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_sgp_ngdb_cmibs_legend2.png)
 
 
-### Lithologies
-
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/liths.png)
 
 # SGP

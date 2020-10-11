@@ -10,3 +10,5 @@ The samples come from 942 individual sites, from 46 countries.
 64% of samples are fine grained siliciclastic rocks (shale, mudstone or siltstone). 
 
 Of the 20811 samples, 19672 have associated data: some samples from active projects did not yet have data at the time of the Phase 1 freeze. 
+
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/map_sgp.png)

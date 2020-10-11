@@ -1,4 +1,4 @@
-The SGP portion of the total data includes 20811 samples with 518291 results. 
+The SGP portion of the data includes 20811 samples with 518291 results. 
 
 * 64% of the data come from [160 published sources](https://github.com/ufarrell/sgp_phase1/wiki/SGP-data-references).
 * 36% are from unpublished sources, including new and legacy data provided by [SGP collaborators](https://github.com/ufarrell/sgp_phase1/wiki/SGP-Collaborators)

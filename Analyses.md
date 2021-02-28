@@ -1,7 +1,7 @@
 ## Analytical Methods
     
    
-The diagram below illustrates the proportion of individual results for each analytical method.  Some methods have been simplified/concatenated for clarity (e.g. XRF includes ED-XRF WD-XRF and XRF). For full list of analytical methods for all sources see table below. 
+The diagram below illustrates the proportion of individual results for each analytical method.  Some methods have been simplified/concatenated for clarity (e.g. XRF includes ED-XRF WD-XRF and XRF). See table below for full list of analytical methods.
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/ana_methods.jpg)
 

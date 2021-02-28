@@ -1,8 +1,16 @@
 ## Analytes
 
 ## Analytical Methods
+    
+   
+The diagram below illustrates the proportion of individual results for each analytical method.  Some methods have been simplified/concatenated for clarity (e.g. XRF includes ED-XRF WD-XRF and XRF). For full list of analytical methods for all sources see table below. 
+
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/ana_methods.jpg)
-Analytical methods (individual results per method)
+
+
+
+
+
 
 | ana_method_code | ana_method_desc                                                                | count_result | count_sample |
 |-----------------|--------------------------------------------------------------------------------|--------------|--------------|

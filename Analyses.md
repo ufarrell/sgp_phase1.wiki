@@ -1,5 +1,3 @@
-## Analytes
-
 ## Analytical Methods
     
    

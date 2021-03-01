@@ -42,7 +42,7 @@ The diagram below illustrates the proportion of individual results for each anal
 | ICP:MS-LA       | Inductively coupled plasma mass spectrometry laser ablation                    | 3331         | 109          |
 | ML              | Mass loss on acidification                                                     | 3329         | 3128         |
 | ES              | Emission spectrography.                                                        | 3275         | 617          |
-| IRMS            | isotope ratio mass spectrometry                                                | 3050         | 1873         |
+| IRMS            | Isotope ratio mass spectrometry                                                | 3050         | 1873         |
 | GR              | Measurement of total gamma ray radiation and converted to parts-per-million.   | 3048         | 3048         |
 | SSMS            | Spark source mass spectrometry                                                 | 2916         | 150          |
 | CF-IRMS         | Continuous flow mass spectrometry                                              | 2619         | 1282         |

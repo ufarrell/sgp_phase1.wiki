@@ -23,7 +23,7 @@ This category describes any experimental methods applied before a sample is anal
 
 ### Table 1: Analytical Methods
 | ana_method_code | ana_method_desc                                                                | count_result | count_sample |
-|-----------------|--------------------------------------------------------------------------------|--------------|--------------|
+-----|-----|-----|-----|
 | N/A             | Not available, unknown or not relevant                                         | 1160462      | 43501        |
 | ICP:AES         | Inductively coupled plasma atomic emission spectroscopy                        | 584852       | 18492        |
 | ICP:MS          | Inductively coupled plasma mass spectrometry                                   | 287343       | 10711        |
@@ -106,7 +106,7 @@ This category describes any experimental methods applied before a sample is anal
 ### Table 2: Experimental Methods
 
 **exp_method_code**|**exp_method_desc**|**count_result**
-:-----:|:-----:|:-----:
+-----|-----|-----
 NULL|NULL|1407128
 Tot_digest|Total digestion, no details provided|601996
 MA_4|Multi-acid digest: HNO3/HClO4/HF/HCl.|182041

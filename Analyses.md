@@ -16,12 +16,12 @@ The diagram below illustrates the proportion of individual results for each anal
 
 ## Experimental Methods
 
-This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS. Determining how much detail to include is a particular challenge in this case, and one of the goals of Phase 2 is to review this dictionary. In the case of SGP data, information from the published methods section is cut-and-paste into the free text 'analysis_notes' column where possible, and therefore more detail may be available if needed. Some analytical methods are not necessarily associated with an experimental method, which partly accounts for the relatively high proportion of empty (NULL) values.
+This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS. Determining how much detail to include is a particular challenge in this case, and one of the goals of Phase 2 is to review this dictionary. In the case of SGP data, information from the published methods section is cut-and-paste into the free text 'analysis_notes' column where possible, and therefore more detail may be available if needed. Some analytical methods are not necessarily associated with an experimental method, which partly accounts for the relatively high proportion of empty (NULL) values.See table below for full list of experimental methods.
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/experimental_method.jpg)
 
 
-
+### Table 1: Analytical Methods
 | ana_method_code | ana_method_desc                                                                | count_result | count_sample |
 |-----------------|--------------------------------------------------------------------------------|--------------|--------------|
 | N/A             | Not available, unknown or not relevant                                         | 1160462      | 43501        |
@@ -102,6 +102,8 @@ This category describes any experimental methods applied before a sample is anal
 | EDEM            | Energy dispersive EM                                                           | 21           | 21           |
 | GC:MS           | Gas chromatography mass-spectrometry                                           | 6            | 3            |
 | VR              | Vitrinite reflectance                                                          | 5            | 5            |
+
+### Table 2: Experimental Methods
 
 **exp_method_code**|**exp_method_desc**|**count_result**
 :-----:|:-----:|:-----:
@@ -202,6 +204,7 @@ AVS_1|Hot 6N HCl and SnCl2 method of Rice et al. (1993) |10
 CH2Cl2-HF-BF3|Bitumen extracted with methylene chloride, demineralized with HF-BF3, oxidised with cupric oxide, heated to 800degC for 12hrs|9
 HNO3_part|HNO3 partial digestion|8
 
+### Table 3: Analytes
 
 **analyte**|**count_result**
 :-----:|:-----:

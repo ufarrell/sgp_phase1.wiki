@@ -22,7 +22,7 @@ This category describes any experimental methods applied before a sample is anal
 
 
 ### Table 1: Analytical Methods
-| ana_method_code | ana_method_desc                                                                | count_result | count_sample |
+| **ana_method_code**| **ana_method_desc**                                                                | **count_result** | **count_sample** |
 -----|-----|-----|-----|
 | N/A             | Not available, unknown or not relevant                                         | 1160462      | 43501        |
 | ICP:AES         | Inductively coupled plasma atomic emission spectroscopy                        | 584852       | 18492        |
@@ -118,15 +118,15 @@ Fusion|Fusion digestion|34042
 CBST|Combustion|23325
 MA_3|Multi-acid digest: HNO3/HCl/HF|22163
 AR|Aqua Regia (3:1 HCl: HNO3).|20841
-HCl_decarb|Treated with HCl to remove carbonate. A variety of different concentrations, temperatures and times are used.|17955
+HCl_decarb|Treated with HCl to remove carbonate. A variety of different concentrations, <br>temperatures and times are used.|17955
 Na2O2|Sodium peroxide sinter|17915
-CRS|Heated with 6M HCl and chromium choride under anoxic conditions, sulfur trapped by silver nitrate, precipitated as silver sulfide. |17448
+CRS|Heated with 6M HCl and chromium choride under anoxic conditions, sulfur <br>trapped by silver nitrate, precipitated as silver sulfide. |17448
 Part_digest|Partial digestion, no details provided|11658
 SeqA|1M sodium acetate solution (at 50degC) buffered with acetic acid to pH 4.5 for 48 hours|9593
 MA_2|Multi-acid digest: HNO3/HF|9529
-SeqC|6hrs with 0.2M ammonium oxalate and 0.17M oxalic acid solution buffered with ammonium hydroxide to pH 3.2|9280
+SeqC|6hrs with 0.2M ammonium oxalate and 0.17M oxalic acid solution buffered <br>with ammonium hydroxide to pH 3.2|9280
 MA_5|Multi-acid digest: HNO3/HClO4/HF/H3BO3/HCl|9248
-SeqB|2 hrs with 50g/L sodium dithionite solution buffered with 0.35M acetic acid and 0.2M sodium citrate to pH4.8|9206
+SeqB|2 hrs with 50g/L sodium dithionite solution buffered with 0.35M acetic acid and <br>0.2M sodium citrate to pH4.8|9206
 Fused beads|Fused glass beads|8319
 MA_3b|Multi-acid digest:HF/HNO3/HClO4|4595
 HNO3|Digestion with nitric acid|4291
@@ -151,11 +151,11 @@ HClO4|Perchloric acid|540
 HCl_48h_hot_12M|Heated to 900℃ for 8hrs, cooled, then heated to 145℃ with 12M HCl for 48hrs|491
 MA_2e|Multi-acid digest: HClO4/H3PO4|455
 Carius_CrH2S04|Digestion with CrVI-H2SO4 solution, using Carius tube technique|399
-NaCl_NaOCl_HCl|Treated with NaCl and NaOCl (for removal of sulfate minerals, and organically bound sulfur) and HCl|381
+NaCl_NaOCl_HCl|Treated with NaCl and NaOCl (for removal of sulfate minerals, <br>and organically bound sulfur) and HCl|381
 Sinter|sinter, unspecified|381
-NaCl_NaOCl_HCl_BaCl2|Leached of soluble sulfates in a NaCl solution, dissolved in HCl, an excess of BaCl2 was added to precipitate BaSO4.|363
+NaCl_NaOCl_HCl_BaCl2|Leached of soluble sulfates in a NaCl solution, dissolved in HCl, <br>an excess of BaCl2 was added to precipitate BaSO4.|363
 LF|See CSA04V method of SGS|342
-HNO3_REE|Leached with HNO3, dried and ashed, leached again with HNO3 to extract REE, dried, reported with respect to TOC content|330
+HNO3_REE|Leached with HNO3, dried and ashed, leached again with HNO3 to extract REE, <br>dried, reported with respect to TOC content|330
 Seq_Ker|Sequential kerogen extraction|320
 MA_2d|HF/H2SO4 digestion|265
 CrVIO3-H2SO4|NULL|234
@@ -175,17 +175,17 @@ HF|Digestion with HF|142
 Acetate_24hr|1M sodium acetate solution buffered with acetic acid to pH 4.5 for 24 hours|135
 SSB|Standard-sample bracketing method (SSB) described in Schoenberg and von Blanckenburg (2005) |133
 HCl_P|1N HCl after ashing for 2h at 550℃, for determining total phosphorous |133
-MA_HLS|Multi acid digestion to remove carbonate and silicates, followed by heavy liquid separation to separate kerogen|132
+MA_HLS|Multi acid digestion to remove carbonate and silicates, <br>followed by heavy liquid separation to separate kerogen|132
 MA_2b|Digest with two acids: HCl/HF|104
 TD|Heating in stages to dry and decompose, capture of evolved gases by amalgamation with gold|103
 SeqC_phos|1.2 M cold HCl for crystalline fluorapatite (P-xl)|98
 SeqB_phos|1 M sodium acetate (pH = 4.0) for carbonate fluorapatite, biogenic hydroxyapatite, and carbonate-bound P|98
 SeqD_phos|1.2 M cold HCl after a 2 h ignition at 550℃ for organic P (P-org). |98
 MA_2_HPT|Two acid digestion at high temperature and pressure|96
-NaCl-BaCl2|warm 10percent NaCl solution, filtering insoluble residues, acidifying to pH 4, and then adding BaCl2 to precipitate BaSO4.|95
-SeqA_phos|0.3 M sodium-citrate, 1 M sodium bicarbonate, and 0.14 M sodium dithionite (pH = 7.5) to extract P bound to reducible/reactive ferric iron minerals (P-fe)|86
+NaCl-BaCl2|warm 10percent NaCl solution, filtering insoluble residues, acidifying to pH 4, <br>and then adding BaCl2 to precipitate BaSO4.|95
+SeqA_phos|0.3 M sodium-citrate, 1 M sodium bicarbonate, and 0.14 M sodium dithionite (pH = 7.5) <br>to extract P bound to reducible/reactive ferric iron minerals (P-fe)|86
 AE|Anion-exchange separation|78
-MA_TCF|HF-HClO4-HNO3 digest, filtered with thiol cotton fibers (TCF), Se desorbed with HNO3 partially evaporated and redissolved in HCl for analysis|77
+MA_TCF|HF-HClO4-HNO3 digest, filtered with thiol cotton fibers (TCF), Se desorbed with HNO3 <br>partially evaporated and redissolved in HCl for analysis|77
 HCl_24h_cold|Cold 1M HCl, 24hr|72
 CBST_BaCl2|Combustion, precipitation with BaCl2|66
 KNO3|KNO3 digestion.|58
@@ -196,12 +196,12 @@ Dith_2h|Citrate-buffered (pH 4.8) sodium dithionite solution, 2hr. |37
 Cr_DS|Cr isotopes double spike method - see analysis notes for more details in each case|35
 U_DS|Uranium isotopes, determined using double-spike method|24
 PbO_FA|PbO fire assay chemical separation.|22
-MA_TCF_AR|HF-HClO4-HNO3 digest, filtered with thiol cotton fibers (TCF), treated with Aqua Regia, Se desorbed with HNO3 partially evaporated and redissolved in HCl for analysis|21
+MA_TCF_AR|HF-HClO4-HNO3 digest, filtered with thiol cotton fibers (TCF), treated with Aqua Regia, <br>Se desorbed with HNO3 partially evaporated and redissolved in HCl for analysis|21
 Fe_DS|57Fe-58Fe double-spike method described in Swanner et al. (2015),|16
 Na2CO3/ZnO|Na2CO3 and ZnO sinter digestion.|14
 MA_TCF+/-AR|See MA+TCF and MA+TCF+AR|12
 AVS_1|Hot 6N HCl and SnCl2 method of Rice et al. (1993) |10
-CH2Cl2-HF-BF3|Bitumen extracted with methylene chloride, demineralized with HF-BF3, oxidised with cupric oxide, heated to 800degC for 12hrs|9
+CH2Cl2-HF-BF3|Bitumen extracted with methylene chloride, demineralized with HF-BF3, <br>oxidised with cupric oxide, heated to 800degC for 12hrs|9
 HNO3_part|HNO3 partial digestion|8
 
 ### Table 3: Analytes

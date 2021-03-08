@@ -14,7 +14,11 @@ The diagram below illustrates the proportion of individual results for each anal
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/ana_methods.jpg)
 
 
+## Experimental Methods
 
+This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS. Determining how much detail to include is a particular challenge in this case, and one of the goals of Phase 2 is to review this dictionary. In the case of SGP data, information from the published methods section is cut-and-paste into the free text 'analysis_notes' column where possible, and therefore more detail may be available if needed. Some analytical methods are not necessarily associated with an experimental method, which partly accounts for the relatively high proportion of empty (NULL) values.
+
+![](https://github.com/ufarrell/sgp_phase1/blob/master/images/experimental_method.png)
 
 
 

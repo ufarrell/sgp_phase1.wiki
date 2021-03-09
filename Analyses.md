@@ -4,7 +4,7 @@ Data collected for the Phase 1 of SGP includes carbon and sulfur abundances and 
 
 ![](https://github.com/ufarrell/sgp_phase1/blob/master/images/analytes.png)
 
-A full table of analytes and the number of results is presented below. Note that we store data as it is reported in the original publications. Thus, we have, for example, values reported for both Al and Al2O3. On the sgp search website, however, all are reported as Al (after conversion of Al2O3). 
+A full table of analytes and the number of results is presented below. Note that we store data as it is reported in the original publications. Thus, we have, for example, values for both Al and Al2O3 - on the sgp search website, however, all would be reported as Al (after conversion of Al2O3). 
 
 ### Table 1: Analytes
 

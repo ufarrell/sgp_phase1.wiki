@@ -1,4 +1,4 @@
-## Published studies with data included in Phase 2
+## Published studies with data included in Phase 1
 
 Ahm, A.-S. C., Bjerrum, C. J., & Hammarlund, E. U. (2017). Disentangling the record of diagenesis, local redox conditions, and global seawater chemistry during the latest Ordovician glaciation. Earth and Planetary Science Letters, 459, 145–156. https://doi.org/10.1016/j.epsl.2016.09.049
 

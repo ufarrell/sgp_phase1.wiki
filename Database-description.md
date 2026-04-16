@@ -1,9 +1,9 @@
-Navigate through database in full here: https://ufarrell.github.io/sgp_phase1/
+Navigate through database in full here: https://sgp-docs.github.io/sgp_phase1/
 
 ## Simplified diagram of the SGP database
 
 
-![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
+![simple diagram of sgp database](https://github.com/sgp-docs/sgp_phase1/blob/master/images/DB_simple.png)
 
 ## Sample
 
